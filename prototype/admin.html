@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CMS Management Simulator - Teknik Mekatronika UNTIDAR</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/admin.css">
+</head>
+<body>
+
+  <div class="admin-layout">
+    <!-- Sidebar -->
+    <aside class="admin-sidebar">
+      <div class="admin-sidebar-title">
+        <span>&#9881;</span> CMS PRODI PANEL
+      </div>
+      <div style="font-size: 0.8rem; color: #94a3b8; margin-bottom: 1.5rem;">
+        Simulator Pengelolaan Konten &amp; Layout Web Akademik
+      </div>
+
+      <ul class="admin-menu">
+        <li class="admin-menu-item active"><a href="#tab-layout">&#9881; Tata Letak &amp; Section</a></li>
+        <li class="admin-menu-item"><a href="#tab-general">&#128221; Identitas &amp; Pengumuman</a></li>
+        <li class="admin-menu-item"><a href="#tab-content">&#128218; Manajemen Konten &amp; Matkul</a></li>
+        <li class="admin-menu-item"><a href="#tab-media">&#128247; Media &amp; Dokumen</a></li>
+        <li class="admin-menu-item"><a href="index.html" target="_blank" style="color: #00fff5; margin-top: 2rem;">&#128065; Lihat Website Publik &#8599;</a></li>
+      </ul>
+    </aside>
+
+    <!-- Main Admin Workspace -->
+    <main class="admin-main">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+        <div>
+          <h1 style="font-size: 1.75rem; color: var(--primary-navy); font-weight: 800;">Pengaturan Website &amp; Layout Beranda</h1>
+          <p style="color: var(--text-muted); font-size: 0.95rem;">Kelola visibilitas section beranda, ganti teks pengumuman, dan simulasikan fleksibilitas tata kelola CMS.</p>
+        </div>
+        <div style="display: flex; gap: 0.75rem;">
+          <button id="btn-reset-default" class="btn btn-outline btn-sm">Reset ke Default</button>
+          <button id="btn-save-settings" class="btn btn-primary btn-sm">&#128190; Simpan Perubahan</button>
+        </div>
+      </div>
+
+      <!-- Kartu 1: Visibilitas & Tata Letak Section Beranda -->
+      <section class="admin-card" id="tab-layout">
+        <div class="admin-card-title">
+          <span>&#9776; Urutan &amp; Visibilitas Section Beranda (Homepage Layout)</span>
+          <span style="font-size: 0.8rem; color: var(--accent-teal); font-weight: 600;">Interaktif Real-time</span>
+        </div>
+        <p style="font-size: 0.875rem; color: var(--text-muted); margin-bottom: 1.5rem;">
+          Aktifkan atau nonaktifkan section di halaman utama tanpa menyentuh source code HTML. Perubahan langsung disimpan di browser (localStorage) dan diterapkan pada halaman beranda publik.
+        </p>
+
+        <div style="display: flex; flex-direction: column; gap: 1rem;">
+          <!-- Section Hero -->
+          <div style="display: flex; align-items: center; justify-content: space-between; padding: 1rem; background: var(--bg-surface-alt); border-radius: var(--radius-md);">
+            <div>
+              <strong>1. Banner Utama (Hero Section)</strong>
+              <div style="font-size: 0.8rem; color: var(--text-muted);">Judul prodi, tagline, ilustrasi robotika, dan tombol aksi utama.</div>
+            </div>
+            <label class="toggle-switch">
+              <input type="checkbox" id="toggle-hero" checked>
+              <span class="slider"></span>
+            </label>
+          </div>
+
+          <!-- Section Stats -->
+          <div style="display: flex; align-items: center; justify-content: space-between; padding: 1rem; background: var(--bg-surface-alt); border-radius: var(--radius-md);">
+            <div>
+              <strong>2. Quick Stats Strip (Informasi Singkat SKS &amp; Akreditasi)</strong>
+              <div style="font-size: 0.8rem; color: var(--text-muted);">Metrik ringkas: 144 SKS, Kurikulum OBE, Gedung FT, dsb.</div>
+            </div>
+            <label class="toggle-switch">
+              <input type="checkbox" id="toggle-stats" checked>
+              <span class="slider"></span>
+            </label>
+          </div>
+
+          <!-- Section Profil Ringkas -->
+          <div style="display: flex; align-items: center; justify-content: space-between; padding: 1rem; background: var(--bg-surface-alt); border-radius: var(--radius-md);">
+            <div>
+              <strong>3. Pilar Keilmuan &amp; Pengenalan Prodi</strong>
+              <div style="font-size: 0.8rem; color: var(--text-muted);">Grid 4 disiplin ilmu (Mesin, Elektronika, Kendali, Informatika).</div>
+            </div>
+            <label class="toggle-switch">
+              <input type="checkbox" id="toggle-profilRingkas" checked>
+              <span class="slider"></span>
+            </label>
+          </div>
+
+          <!-- Section Kegiatan Unggulan -->
+          <div style="display: flex; align-items: center; justify-content: space-between; padding: 1rem; background: var(--bg-surface-alt); border-radius: var(--radius-md);">
+            <div>
+              <strong>4. Kegiatan Terkini (Dosen, Mahasiswa, Prodi)</strong>
+              <div style="font-size: 0.8rem; color: var(--text-muted);">Menampilkan cuplikan artikel dan dokumentasi agenda terbaru.</div>
+            </div>
+            <label class="toggle-switch">
+              <input type="checkbox" id="toggle-kegiatanUnggulan" checked>
+              <span class="slider"></span>
+            </label>
+          </div>
+
+          <!-- Section Prestasi -->
+          <div style="display: flex; align-items: center; justify-content: space-between; padding: 1rem; background: var(--bg-surface-alt); border-radius: var(--radius-md);">
+            <div>
+              <strong>5. Prestasi &amp; Rekognisi Unggulan</strong>
+              <div style="font-size: 0.8rem; color: var(--text-muted);">Highlight kejuaraan robotika dan publikasi jurnal dosen.</div>
+            </div>
+            <label class="toggle-switch">
+              <input type="checkbox" id="toggle-prestasiHighlight" checked>
+              <span class="slider"></span>
+            </label>
+          </div>
+
+          <!-- Section Mitra Kerjasama -->
+          <div style="display: flex; align-items: center; justify-content: space-between; padding: 1rem; background: var(--bg-surface-alt); border-radius: var(--radius-md);">
+            <div>
+              <strong>6. Mitra Kerja Sama (DUDI &amp; Asosiasi)</strong>
+              <div style="font-size: 0.8rem; color: var(--text-muted);">Logo dan daftar mitra magang industri MBKM.</div>
+            </div>
+            <label class="toggle-switch">
+              <input type="checkbox" id="toggle-mitraKerjasama" checked>
+              <span class="slider"></span>
+            </label>
+          </div>
+        </div>
+      </section>
+
+      <!-- Kartu 2: Identitas & Teks Pengumuman -->
+      <section class="admin-card" id="tab-general">
+        <div class="admin-card-title">
+          <span>&#128221; Informasi Umum &amp; Bar Pengumuman</span>
+        </div>
+        
+        <div class="form-group">
+          <label class="form-label" for="cms-site-title">Nama Website Program Studi</label>
+          <input type="text" id="cms-site-title" class="form-control" value="Program Studi S1 Teknik Mekatronika Universitas Tidar">
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="cms-announcement">Teks Pengumuman Berjalan (Top Bar)</label>
+          <input type="text" id="cms-announcement" class="form-control" value="Penerimaan Mahasiswa Baru & Beasiswa Riset Mekatronika FT UNTIDAR Telah Dibuka">
+        </div>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+          <div class="form-group">
+            <label class="form-label" for="cms-email">Email Kontak Resmi</label>
+            <input type="email" id="cms-email" class="form-control" value="mekatronika@untidar.ac.id">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="cms-phone">Nomor Telepon / Fax</label>
+            <input type="text" id="cms-phone" class="form-control" value="(0293) 364113">
+          </div>
+        </div>
+      </section>
+
+      <!-- Kartu 3: Ringkasan Pengelolaan CMS Resmi -->
+      <section class="admin-card" id="tab-content">
+        <div class="admin-card-title">
+          <span>&#128196; Panduan Implementasi ke CMS Resmi UNTIDAR</span>
+        </div>
+        <p style="color: var(--text-muted); font-size: 0.9rem; line-height: 1.7; margin-bottom: 1rem;">
+          Website ini dirancang secara modular agar mudah disesuaikan dengan CMS apa pun yang digunakan oleh Universitas Tidar (WordPress, Drupal, Joomla, atau CMS In-house FT UNTIDAR):
+        </p>
+        <ul style="color: var(--text-muted); font-size: 0.88rem; line-height: 1.8; padding-left: 1.25rem;">
+          <li><strong>Post Type 'Kegiatan':</strong> Terdiri dari kategori Dosen, Mahasiswa, dan Program Studi dengan format featured image rasio 16:9.</li>
+          <li><strong>Post Type 'Prestasi':</strong> Dilengkapi taksonomi tahun perolehan dan tingkat kompetensi (Nasional, Regional, Internasional).</li>
+          <li><strong>Tabel Kurikulum:</strong> Memanfaatkan tag HTML tabel baku (<code>&lt;table class="academic-table"&gt;</code>) yang responsif di semua perangkat.</li>
+          <li><strong>Widget Mitra &amp; Unduhan:</strong> Dapat dikelola melalui menu Custom Fields atau media library CMS resmi.</li>
+        </ul>
+      </section>
+
+      <div style="text-align: right;">
+        <button id="btn-save-bottom" class="btn btn-primary">&#128190; Simpan Semua Pengaturan</button>
+      </div>
+    </main>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+  <script>
+    // Script khusus interaksi panel dashboard
+    document.addEventListener('DOMContentLoaded', () => {
+      const cfg = getCMSConfig();
+
+      // Set input values dari state
+      const annInput = document.getElementById('cms-announcement');
+      if (annInput && cfg.announcement) annInput.value = cfg.announcement;
+
+      const titleInput = document.getElementById('cms-site-title');
+      if (titleInput && cfg.siteTitle) titleInput.value = cfg.siteTitle;
+
+      // Set checkboxes
+      for (const [secKey, secVal] of Object.entries(cfg.sections)) {
+        const chk = document.getElementById(`toggle-${secKey}`);
+        if (chk) {
+          chk.checked = secVal.visible;
+        }
+      }
+
+      function handleSave() {
+        cfg.announcement = document.getElementById('cms-announcement').value;
+        cfg.siteTitle = document.getElementById('cms-site-title').value;
+
+        for (const secKey of Object.keys(cfg.sections)) {
+          const chk = document.getElementById(`toggle-${secKey}`);
+          if (chk) {
+            cfg.sections[secKey].visible = chk.checked;
+          }
+        }
+
+        saveCMSConfig(cfg);
+        alert('Pengaturan CMS berhasil disimpan ke localStorage! Perubahan langsung diterapkan pada halaman publik.');
+      }
+
+      document.getElementById('btn-save-settings')?.addEventListener('click', handleSave);
+      document.getElementById('btn-save-bottom')?.addEventListener('click', handleSave);
+
+      document.getElementById('btn-reset-default')?.addEventListener('click', () => {
+        if (confirm('Kembalikan seluruh layout ke konfigurasi default?')) {
+          localStorage.removeItem('mekatronika_cms_config');
+          location.reload();
+        }
+      });
+    });
+  </script>
+</body>
+</html>
