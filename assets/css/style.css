@@ -1,20 +1,24 @@
 /* ==========================================================================
-   TEMA & VARIABEL WARNA (AKADEMIK UNTIDAR MEKATRONIKA)
-   Warna: Biru Tua Institusi, Emas Aksen Untidar, Turquoise/Teal Tech, Putih/Abu Bersih
+   TEMA & VARIABEL WARNA RESMI (AKADEMIK UNTIDAR MEKATRONIKA)
+   Warna: Biru Institusi UNTIDAR (#1e4b85), Kuning Almamater & Emas Statuta (#f59e0b / #cc9a33), Putih & Abu Bersih
    ========================================================================== */
 :root {
-  /* Brand Palette */
-  --primary-navy: #0a2540;        /* Deep Academic Navy */
-  --primary-blue: #144272;        /* Classic Institutional Blue */
-  --primary-light: #205295;       /* Vibrant Accent Blue */
+  /* Brand Palette Resmi UNTIDAR */
+  --primary-navy: #0e2b4c;        /* Biru Gelap UNTIDAR (Deep Institutional Blue) */
+  --primary-blue: #1e4b85;        /* Biru UNTIDAR Resmi (#1e4b85) */
+  --primary-light: #2b6cb0;       /* Biru Terang Aksen */
   
-  --accent-teal: #00adb5;         /* Modern Tech Turquoise */
-  --accent-teal-dark: #00818a;    /* Darker Turquoise for hover */
-  --accent-teal-soft: #e6f7f8;    /* Subdued Teal Background */
-  
-  --accent-gold: #cc9a33;         /* Untidar Gold/Yellow Heritage */
-  --accent-gold-light: #fff8e6;   /* Light Gold Tint */
+  --untidar-gold: #cc9a33;        /* Kuning Emas Statuta UNTIDAR */
+  --untidar-yellow: #f59e0b;      /* Kuning Khas Almamater UNTIDAR */
+  --accent-gold: #cc9a33;         /* Untidar Gold */
+  --accent-gold-dark: #b45309;    /* Gold Darker */
+  --accent-gold-light: #fef3c7;   /* Kuning Muda Lembut / Background Tint */
+  --accent-gold-subtle: #fffbeb;  /* Amber 50 Soft Background */
 
+  --accent-teal: #1e4b85;         /* UNTIDAR Blue untuk aksi primer */
+  --accent-teal-dark: #0e2b4c;    /* Navy hover */
+  --accent-teal-soft: #eff6ff;    /* Subdued Blue Background */
+  
   /* Neutral Shades */
   --bg-page: #f8fafc;             /* Slate 50 Neutral Clean */
   --bg-surface: #ffffff;          /* Pure White Container */
@@ -25,7 +29,7 @@
   --text-subtle: #94a3b8;         /* Slate 400 Inactive & Borders */
   
   --border-color: #e2e8f0;        /* Crisp divider lines */
-  --border-focus: #00adb5;
+  --border-focus: #1e4b85;
   
   /* Status Colors */
   --status-success: #10b981;
@@ -215,8 +219,9 @@ ul {
 }
 
 .nav-link:hover, .nav-link.active {
-  color: var(--accent-teal);
-  background-color: var(--accent-teal-soft);
+  color: var(--primary-blue);
+  background-color: var(--accent-gold-subtle);
+  border-bottom: 2px solid var(--untidar-gold);
 }
 
 .dropdown-icon {
@@ -299,15 +304,15 @@ ul {
 }
 
 .btn-primary {
-  background-color: var(--accent-teal);
+  background-color: var(--primary-blue);
   color: #ffffff;
 }
 
 .btn-primary:hover {
-  background-color: var(--accent-teal-dark);
+  background-color: var(--primary-navy);
   color: #ffffff;
   transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(0, 173, 181, 0.35);
+  box-shadow: 0 4px 12px rgba(30, 75, 133, 0.35);
 }
 
 .btn-navy {
@@ -323,25 +328,25 @@ ul {
 }
 
 .btn-outline {
-  border-color: var(--border-color);
+  border-color: var(--primary-blue);
   background-color: transparent;
-  color: var(--primary-navy);
+  color: var(--primary-blue);
 }
 
 .btn-outline:hover {
-  border-color: var(--accent-teal);
-  color: var(--accent-teal);
-  background-color: var(--accent-teal-soft);
+  border-color: var(--untidar-gold);
+  color: var(--primary-navy);
+  background-color: var(--accent-gold-subtle);
 }
 
 .btn-gold {
-  background-color: var(--accent-gold);
-  color: var(--primary-navy);
+  background-color: var(--untidar-yellow);
+  color: #0e2b4c;
   font-weight: 700;
 }
 
 .btn-gold:hover {
-  background-color: #b58625;
+  background-color: var(--accent-gold-dark);
   color: #ffffff;
 }
 
@@ -355,7 +360,7 @@ ul {
    PAGE HERO / BANNER SECTIONS
    ========================================================================== */
 .hero-home {
-  background: linear-gradient(135deg, #07192f 0%, #0a2540 60%, #144272 100%);
+  background: linear-gradient(135deg, #091d34 0%, #0e2b4c 55%, #1e4b85 100%);
   color: #ffffff;
   padding: 4.5rem 0;
   position: relative;
@@ -552,7 +557,7 @@ ul {
 
 .section-tag {
   display: inline-block;
-  color: var(--accent-teal);
+  color: var(--accent-gold-dark);
   font-weight: 700;
   font-size: 0.8125rem;
   letter-spacing: 0.08em;
