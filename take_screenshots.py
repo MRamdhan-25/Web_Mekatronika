@@ -3,7 +3,8 @@ import subprocess
 import time
 
 chrome_path = r"C:\Program Files\Google\Chrome\Application\chrome.exe"
-base_dir = r"C:\Users\Madokenz\Documents\Web_Mekatronika\prototype"
+current_dir = os.path.dirname(os.path.abspath(__file__))
+base_dir = os.path.join(current_dir, "prototype")
 screenshots_dir = os.path.join(base_dir, "screenshots")
 
 pages = [

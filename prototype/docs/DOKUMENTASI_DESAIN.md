@@ -98,15 +98,34 @@ Palet warna dirancang berdasarkan Statuta Universitas Tidar yang dipadukan denga
 - Grid kartu mitra DUDI dan perguruan tinggi rekanan.
 
 ### 8. Halaman Unduhan (`download.html`)
-- Daftar berkas akademik dengan ikon dokumen, deskripsi berkas, ukuran file, dan tombol download langsung.
+- Mengadopsi struktur pengelompokan informatif ala DPP UIR:
+  1. *Layanan & SOP Mahasiswa Aktif* (Perubahan KRS, cuti kuliah, peminjaman alat lab).
+  2. *Kurikulum OBE, CPL & Kalender Akademik* (Buku pedoman kurikulum dan kalender resmi tahun ajaran berjalan).
+  3. *Tugas Akhir, Skripsi & Magang Industri (MBKM)* (Template LaTeX/Word dan buku panduan PKL).
+  4. *Keselamatan Kerja Laboratorium (K3)* (SOP penanganan tegangan tinggi, manipulator, dan pneumatik).
 
 ### 9. Halaman Kontak (`contact.html`)
-- Layout 2 kolom: Kolom kiri informasi fisik sekretariat prodi, telepon, email, dan jam operasional; kolom kanan formulir kirim pesan terpadu.
+- Layout 2 kolom: Informasi fisik sekretariat prodi, telepon, email, serta formulir kirim pesan terpadu.
+- **Section Transparansi Jam Layanan:** Tabel jam operasional loket tata usaha (Senin–Jumat) beserta jam istirahat sholat dan tombol aksi langsung WhatsApp Helpdesk prodi.
 
 ### 10. Panel CMS Simulator (`admin.html`)
 - Layout sidebar + main view dashboard.
 - Pengaturan urutan & toggle switch visibilitas setiap section homepage.
 - Editor teks pengumuman dan informasi prodi yang langsung tersimpan di browser secara real-time.
+
+---
+
+## 5. Referensi Arsitektur & Perbandingan Informatif (DPP UIR x UNTIDAR Mekatronika)
+
+Untuk memfasilitasi mahasiswa magang dan pengembang website dalam menyusun portal yang tidak hanya indah secara visual, namun juga solutif bagi mahasiswa, sistem ini mengintegrasikan:
+
+1. **User-Centric Architecture (Diadaptasi dari `dpp.uir.ac.id`):**
+   - Pemisahan jelas antara kebutuhan mahasiswa aktif (SOP KRS, Cuti, Peminjaman Lab) dan kebutuhan publik/calon mahasiswa (Profil, Visi Misi, Akreditasi).
+   - Pengorganisasian dokumen unduhan ke dalam kategori terarah agar mahasiswa tidak kebingungan mencari formulir resmi.
+   - Transparansi jadwal loket tatap muka dan kontak WhatsApp cepat yang aktif merespons di jam kerja.
+2. **Brand & Color Palette Integrity (Sesuai `teknikmekatronika.untidar.ac.id`):**
+   - Tetap setia pada warna resmi Statuta Universitas Tidar (Deep Navy `#0a2540`, Classic Blue `#144272`, Untidar Gold `#cc9a33`) dipadukan dengan aksen mekatronika modern (Teal `#00adb5` & Cyan Glow `#00fff5`).
+   - Mencegah tampilan generik (anti-slop) dengan memberikan kontras tinggi, kartu berhierarki jelas, dan tipografi akademis.
 
 ---
 
