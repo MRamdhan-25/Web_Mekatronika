@@ -12,27 +12,32 @@
 <body>
 
   <!-- Top Bar -->
-  <aside class="top-bar">
+    <!-- Top Bar Identitas Resmi UNTIDAR JTEMI -->
+  <aside class="top-bar" aria-label="Identitas Institusi">
     <div class="container top-bar-inner">
       <div class="top-bar-left">
-        <span class="top-badge">Kerja Sama</span>
-        <span class="top-announcement-text">Sinergi Pendidikan Tinggi, Industri Otomasi Manufaktur, dan Asosiasi Profesi</span>
+        <span>Universitas Tidar &bull; Fakultas Teknik &bull; Jurusan Teknik Elektro, Mekatronika, dan Informasi</span>
       </div>
       <div class="top-bar-right">
-        <a href="contact.html" class="top-link">Inisiasi Kemitraan</a>
+        <span>Helpdesk: +62 813-9347-1791</span>
         <span style="opacity: 0.3;">|</span>
-        <a href="admin.html" class="top-link" style="color: var(--accent-gold); font-weight: 700;">&#9881; Panel CMS</a>
+        <a href="admin.html" class="top-link" style="color: var(--untidar-yellow); font-weight: 700;">&#9881; Panel CMS</a>
       </div>
     </div>
   </aside>
 
-  <!-- Header -->
+  <!-- Main Sticky Header (Standar JTEMI UNTIDAR) -->
   <header class="site-header">
     <div class="container header-inner">
-      <a href="index.html" class="brand-link">
-        <img src="assets/images/logo-untidar-mekatronika.svg" alt="Logo UNTIDAR" class="brand-logo-img">
+      <a href="index.html" class="brand-link" aria-label="Beranda S1 Teknik Mekatronika UNTIDAR">
+        <div class="brand-badge-box">TM</div>
+        <div class="brand-text-col">
+          <span class="brand-subtext">FAKULTAS TEKNIK &bull; UNTIDAR</span>
+          <span class="brand-title">S1 Teknik Mekatronika</span>
+        </div>
       </a>
-            <!-- Desktop & Mobile Navigation Menu (Standar teknikmekatronika.untidar.ac.id) -->
+
+      <!-- Desktop & Mobile Navigation Menu (Persis Referensi teknologiinformasi.untidar.ac.id) -->
       <nav class="nav-menu" id="primary-nav" aria-label="Navigasi Utama">
         <div class="nav-item">
           <a href="index.html" class="nav-link ">Beranda</a>
@@ -46,38 +51,38 @@
           </div>
         </div>
         <div class="nav-item">
-          <a href="curriculum.html" class="nav-link ">Akademik <span class="dropdown-icon">&#9662;</span></a>
+          <a href="activities.html#dosen" class="nav-link ">Dosen &amp; Staf</a>
+        </div>
+        <div class="nav-item">
+          <a href="curriculum.html" class="nav-link ">Kurikulum <span class="dropdown-icon">&#9662;</span></a>
           <div class="nav-dropdown">
-            <a href="curriculum.html" class="dropdown-link">Kurikulum OBE</a>
+            <a href="curriculum.html" class="dropdown-link">Struktur Kurikulum OBE</a>
             <a href="courses.html" class="dropdown-link">Sebaran Mata Kuliah</a>
             <a href="download.html#kalender-kurikulum" class="dropdown-link">Kalender Akademik</a>
           </div>
         </div>
         <div class="nav-item">
-          <a href="activities.html#mahasiswa" class="nav-link ">Kemahasiswaan <span class="dropdown-icon">&#9662;</span></a>
+          <a href="activities.html#prodi" class="nav-link ">Fasilitas</a>
+        </div>
+        <div class="nav-item">
+          <a href="partners.html" class="nav-link active">Karya &amp; Riset <span class="dropdown-icon">&#9662;</span></a>
           <div class="nav-dropdown">
-            <a href="activities.html#mahasiswa" class="dropdown-link">Kegiatan Mahasiswa</a>
+            <a href="partners.html" class="dropdown-link">Kerja Sama Industri</a>
             <a href="partners.html#mbkm" class="dropdown-link">Magang Industri (MBKM)</a>
             <a href="achievements.html" class="dropdown-link">Prestasi Mahasiswa</a>
           </div>
         </div>
         <div class="nav-item">
-          <a href="activities.html#dosen" class="nav-link active">Penelitian &amp; Pengabdian <span class="dropdown-icon">&#9662;</span></a>
-          <div class="nav-dropdown">
-            <a href="activities.html#dosen" class="dropdown-link">Riset &amp; Kegiatan Dosen</a>
-            <a href="partners.html" class="dropdown-link">Kerja Sama &amp; Kemitraan</a>
-          </div>
-        </div>
-        <div class="nav-item">
-          <a href="download.html" class="nav-link ">Unduhan</a>
+          <a href="activities.html#mahasiswa" class="nav-link ">Berita</a>
         </div>
         <div class="nav-item">
           <a href="contact.html" class="nav-link ">Kontak</a>
         </div>
       </nav>
+
       <div class="header-actions">
-        <a href="contact.html" class="btn btn-primary btn-sm">Ajukan Kerjasama</a>
-        <button class="mobile-toggle">&#9776;</button>
+        <a href="contact.html" class="btn-helpdesk">HELPDESK FT</a>
+        <button class="mobile-toggle" aria-label="Buka Menu Navigasi" aria-expanded="false">&#9776;</button>
       </div>
     </div>
   </header>
