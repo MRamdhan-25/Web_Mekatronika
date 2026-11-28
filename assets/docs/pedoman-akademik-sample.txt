@@ -1,0 +1,6 @@
+DOKUMEN CONTOH AKADEMIK RESMI
+Program Studi S1 Teknik Mekatronika
+Fakultas Teknik, Universitas Tidar
+
+File ini adalah representasi placeholder berkas akademik (Buku Pedoman, Silabus, Panduan K3, dan Form PKL) untuk kebutuhan prototipe website.
+Saat implementasi live di CMS universitas, tautan ini dapat dihubungkan ke berkas PDF asli pada server penyimpanan dokumen UNTIDAR.

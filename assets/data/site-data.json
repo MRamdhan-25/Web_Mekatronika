@@ -1,0 +1,72 @@
+{
+  "site": {
+    "name": "Program Studi S1 Teknik Mekatronika",
+    "faculty": "Fakultas Teknik",
+    "university": "Universitas Tidar",
+    "establishedYear": 2023,
+    "accreditation": "Terakreditasi Baik (BAN-PT / LAM Teknik)",
+    "degree": "Sarjana Teknik (S.T.)",
+    "totalCredits": 144,
+    "address": "Gedung Fakultas Teknik, Universitas Tidar, Jl. Kapten Suparman No. 39, Magelang, Jawa Tengah 56116",
+    "phone": "(0293) 364113",
+    "email": "mekatronika@untidar.ac.id",
+    "social": {
+      "instagram": "@mekatronika.untidar",
+      "youtube": "Teknik Mekatronika UNTIDAR Official",
+      "facebook": "Teknik Mekatronika UNTIDAR"
+    }
+  },
+  "courses": [
+    { "code": "MKT101", "name": "Kalkulus I", "credits": 3, "semester": 1, "type": "Wajib" },
+    { "code": "MKT102", "name": "Fisika Dasar & Praktikum", "credits": 4, "semester": 1, "type": "Wajib" },
+    { "code": "MKT103", "name": "Pengantar Teknik Mekatronika", "credits": 2, "semester": 1, "type": "Wajib" },
+    { "code": "MKT104", "name": "Algoritma & Pemrograman Komputer", "credits": 3, "semester": 1, "type": "Wajib" },
+    { "code": "MKT105", "name": "Gambar Teknik & CAD Dasar", "credits": 2, "semester": 1, "type": "Wajib" },
+    { "code": "UNI101", "name": "Pendidikan Pancasila", "credits": 2, "semester": 1, "type": "Wajib Universitas" },
+    { "code": "UNI102", "name": "Bahasa Indonesia Akademik", "credits": 2, "semester": 1, "type": "Wajib Universitas" },
+
+    { "code": "MKT201", "name": "Kalkulus II & Persamaan Diferensial", "credits": 3, "semester": 2, "type": "Wajib" },
+    { "code": "MKT202", "name": "Rangkaian Listrik & Praktikum", "credits": 4, "semester": 2, "type": "Wajib" },
+    { "code": "MKT203", "name": "Mekanika Teknik & Statika Struktur", "credits": 3, "semester": 2, "type": "Wajib" },
+    { "code": "MKT204", "name": "Elektronika Dasar", "credits": 3, "semester": 2, "type": "Wajib" },
+    { "code": "MKT205", "name": "Material Teknik Mekatronika", "credits": 2, "semester": 2, "type": "Wajib" },
+    { "code": "UNI201", "name": "Pendidikan Agama", "credits": 2, "semester": 2, "type": "Wajib Universitas" },
+    { "code": "UNI202", "name": "Bahasa Inggris Teknik", "credits": 2, "semester": 2, "type": "Wajib Universitas" },
+
+    { "code": "MKT301", "name": "Elektronika Daya & Penggerak Motor", "credits": 3, "semester": 3, "type": "Wajib" },
+    { "code": "MKT302", "name": "Sistem Sensor, Transduser & Pengukuran", "credits": 3, "semester": 3, "type": "Wajib" },
+    { "code": "MKT303", "name": "Sistem Mikroprosesor & Mikrokontroler", "credits": 4, "semester": 3, "type": "Wajib" },
+    { "code": "MKT304", "name": "Kinematika & Dinamika Mekanisme", "credits": 3, "semester": 3, "type": "Wajib" },
+    { "code": "MKT305", "name": "Sinyal & Sistem Kontrol Analog", "credits": 3, "semester": 3, "type": "Wajib" },
+    { "code": "MKT306", "name": "Elemen Mesin Mekatronika", "credits": 3, "semester": 3, "type": "Wajib" },
+
+    { "code": "MKT401", "name": "Sistem Kendali Digital & PLC", "credits": 4, "semester": 4, "type": "Wajib" },
+    { "code": "MKT402", "name": "Pneumatika & Hidrolika Industri", "credits": 3, "semester": 4, "type": "Wajib" },
+    { "code": "MKT403", "name": "Sistem Tertanam (Embedded Systems)", "credits": 3, "semester": 4, "type": "Wajib" },
+    { "code": "MKT404", "name": "Pemrosesan Citra & Visi Komputer", "credits": 3, "semester": 4, "type": "Wajib" },
+    { "code": "MKT405", "name": "Metode Numerik & Komputasi Teknik", "credits": 3, "semester": 4, "type": "Wajib" },
+    { "code": "UNI401", "name": "Kewarganegaraan", "credits": 2, "semester": 4, "type": "Wajib Universitas" },
+
+    { "code": "MKT501", "name": "Pengantar Robotika & Kinematika Robot", "credits": 4, "semester": 5, "type": "Wajib" },
+    { "code": "MKT502", "name": "Otomasi Industri & SCADA", "credits": 3, "semester": 5, "type": "Wajib" },
+    { "code": "MKT503", "name": "Kecerdasan Buatan dalam Mekatronika", "credits": 3, "semester": 5, "type": "Wajib" },
+    { "code": "MKT504", "name": "Desain Terintegrasi Mekatronika I (Capstone)", "credits": 3, "semester": 5, "type": "Wajib" },
+    { "code": "MKT505", "name": "Internet of Things (IoT) untuk Industri", "credits": 3, "semester": 5, "type": "Wajib" },
+    { "code": "MKTP51", "name": "Robotika Mobile & Navigasi Otonom", "credits": 3, "semester": 5, "type": "Pilihan" },
+
+    { "code": "MKT601", "name": "Robotika Manipulator Industri", "credits": 3, "semester": 6, "type": "Wajib" },
+    { "code": "MKT602", "name": "Desain Terintegrasi Mekatronika II", "credits": 3, "semester": 6, "type": "Wajib" },
+    { "code": "MKT603", "name": "Metodologi Penelitian & Penulisan Ilmiah", "credits": 2, "semester": 6, "type": "Wajib" },
+    { "code": "MKT604", "name": "Technopreneurship & Etika Profesi Rekayasa", "credits": 2, "semester": 6, "type": "Wajib" },
+    { "code": "MKTP61", "name": "Sistem Kendali Cerdas & Logika Fuzzy", "credits": 3, "semester": 6, "type": "Pilihan" },
+    { "code": "MKTP62", "name": "Manufaktur Presisi & CNC Otomasi", "credits": 3, "semester": 6, "type": "Pilihan" },
+
+    { "code": "MKT701", "name": "Praktik Kerja Lapangan (PKL) / Magang Industri", "credits": 4, "semester": 7, "type": "Wajib" },
+    { "code": "MKT702", "name": "Seminar Proposal Skripsi", "credits": 2, "semester": 7, "type": "Wajib" },
+    { "code": "MKT703", "name": "Kuliah Kerja Nyata (KKN)", "credits": 3, "semester": 7, "type": "Wajib Universitas" },
+    { "code": "MKTP71", "name": "Digital Twin & Cyber-Physical Systems", "credits": 3, "semester": 7, "type": "Pilihan" },
+    { "code": "MKTP72", "name": "Kendaraan Listrik & Sistem Otonomus", "credits": 3, "semester": 7, "type": "Pilihan" },
+
+    { "code": "MKT801", "name": "Tugas Akhir / Skripsi Sarjana", "credits": 6, "semester": 8, "type": "Wajib" }
+  ]
+}

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 80" width="320" height="80">
+  <defs>
+    <linearGradient id="gradUntidar" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a2540" />
+      <stop offset="100%" stop-color="#144272" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e0a926" />
+      <stop offset="100%" stop-color="#b88610" />
+    </linearGradient>
+    <linearGradient id="tealGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00adb5" />
+      <stop offset="100%" stop-color="#00818a" />
+    </linearGradient>
+  </defs>
+  <!-- Emblem Shield -->
+  <g transform="translate(10, 8)">
+    <circle cx="32" cy="32" r="30" fill="url(#gradUntidar)" stroke="#e0a926" stroke-width="2.5"/>
+    <!-- Gear icon for mechatronics -->
+    <path d="M32 16 L35 16 L36 19 L39 20 L42 18 L44 20 L43 23 L45 25 L48 25 L48 28 L45 29 L44 32 L46 35 L44 37 L41 36 L39 38 L38 41 L35 41 L34 38 L31 37 L29 39 L27 37 L28 34 L26 32 L23 32 L23 29 L26 28 L27 25 L25 23 L27 21 L30 22 L32 20 Z" fill="#00adb5" opacity="0.3"/>
+    <!-- Central eagle/mountain heraldic glyph -->
+    <path d="M32 18 L38 28 L44 28 L37 34 L40 44 L32 38 L24 44 L27 34 L20 28 L26 28 Z" fill="url(#goldGrad)"/>
+    <circle cx="32" cy="32" r="6" fill="#0a2540" stroke="#00adb5" stroke-width="2"/>
+    <circle cx="32" cy="32" r="2.5" fill="#ffffff"/>
+  </g>
+  <!-- Typography -->
+  <text x="82" y="30" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-weight="800" font-size="16" fill="#0a2540" letter-spacing="0.5">TEKNIK MEKATRONIKA</text>
+  <text x="82" y="47" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-weight="600" font-size="11.5" fill="#00adb5" letter-spacing="0.3">FAKULTAS TEKNIK</text>
+  <text x="82" y="62" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-weight="500" font-size="10.5" fill="#64748b" letter-spacing="0.2">UNIVERSITAS TIDAR</text>
+</svg>
