@@ -50,11 +50,37 @@ function initMobileNav() {
   const navMenu = document.querySelector('.nav-menu');
 
   if (toggleBtn && navMenu) {
+    let closeBtn = navMenu.querySelector('.drawer-close');
+    if (!closeBtn) {
+      const drawerHeader = document.createElement('div');
+      drawerHeader.className = 'drawer-header';
+      closeBtn = document.createElement('button');
+      closeBtn.type = 'button';
+      closeBtn.className = 'drawer-close';
+      closeBtn.setAttribute('aria-label', 'Tutup Menu Navigasi');
+      closeBtn.innerHTML = '&#10005;';
+      drawerHeader.appendChild(closeBtn);
+      navMenu.prepend(drawerHeader);
+    }
+
+    const setMenuState = (open) => {
+      navMenu.classList.toggle('active', open);
+      toggleBtn.setAttribute('aria-expanded', String(open));
+    };
+
     toggleBtn.addEventListener('click', () => {
-      navMenu.classList.toggle('active');
-      const isOpen = navMenu.classList.contains('active');
-      toggleBtn.setAttribute('aria-expanded', isOpen);
-      toggleBtn.innerHTML = isOpen ? '&#10005;' : '&#9776;';
+      const isOpen = !navMenu.classList.contains('active');
+      setMenuState(isOpen);
+    });
+
+    closeBtn.addEventListener('click', () => {
+      setMenuState(false);
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && navMenu.classList.contains('active')) {
+        setMenuState(false);
+      }
     });
   }
 }

@@ -370,7 +370,7 @@ ul {
   color: #023880;
   border-color: #f5c01a;
 }
-}
+
 
 /* ==========================================================================
    BUTTONS & BADGES
@@ -1283,6 +1283,10 @@ ul {
   }
 }
 
+.drawer-header {
+  display: none;
+}
+
 @media (max-width: 768px) {
   .top-bar {
     display: none;
@@ -1292,21 +1296,66 @@ ul {
   }
   .nav-menu {
     position: fixed;
-    top: 64px;
-    left: 0;
+    top: 0;
+    left: auto;
     right: 0;
     bottom: 0;
-    background-color: #023880;
+    width: 82%;
+    max-width: 360px;
+    background-color: #003B8E;
+    color: #FFFFFF;
     flex-direction: column;
     align-items: stretch;
-    padding: 1.5rem;
+    padding: 0 0 2rem 0;
+    gap: 0;
     overflow-y: auto;
     transform: translateX(100%);
     transition: transform 0.3s ease;
-    box-shadow: var(--shadow-lg);
+    box-shadow: -4px 0 24px rgba(0, 0, 0, 0.25);
+    z-index: 1000;
   }
   .nav-menu.active {
     transform: translateX(0);
+  }
+  .drawer-header {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+  }
+  .drawer-close {
+    background: transparent;
+    border: none;
+    color: #FFFFFF;
+    font-size: 1.5rem;
+    line-height: 1;
+    cursor: pointer;
+    padding: 0.5rem;
+    min-width: 44px;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .nav-item {
+    width: 100%;
+  }
+  .nav-link {
+    display: block;
+    width: 100%;
+    padding: 0.9rem 1.25rem;
+    color: #FFFFFF;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 0;
+  }
+  .nav-link:hover,
+  .nav-link.active {
+    background-color: #FFB300;
+    color: #FFFFFF;
+  }
+  .dropdown-icon {
+    display: none;
   }
   .nav-dropdown {
     position: static;
@@ -1315,10 +1364,27 @@ ul {
     transform: none;
     box-shadow: none;
     border: none;
-    background-color: var(--bg-surface-alt);
-    margin-top: 0.5rem;
-    padding: 0.5rem;
-    border-radius: var(--radius-sm);
+    background-color: #003B8E;
+    margin-top: 0;
+    padding: 0;
+    border-radius: 0;
+    width: 100%;
+  }
+  .dropdown-link {
+    display: block;
+    width: 100%;
+    padding: 0.75rem 1.25rem 0.75rem 2rem;
+    color: #FFFFFF;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 0;
+  }
+  .dropdown-link::before {
+    content: "– ";
+  }
+  .dropdown-link:hover,
+  .dropdown-link.active {
+    background-color: #FFB300;
+    color: #FFFFFF;
   }
   .cards-grid-3 {
     grid-template-columns: 1fr;
