@@ -1,19 +1,20 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sebaran Mata Kuliah - Teknik Mekatronika UNTIDAR</title>
+  <title>Mata Kuliah - Teknik Mekatronika UNTIDAR</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
+
 <body>
 
-  <!-- Top Announcement Bar -->
-    <!-- Top Bar Identitas Resmi UNTIDAR JTEMI -->
-    <!-- Top Bar Identitas Resmi UNTIDAR JTEMI -->
   <!-- Main Sticky Header (Royal Blue #023880 + Yellow Top Border #f5c01a) -->
   <header class="site-header">
     <div class="container header-inner">
@@ -21,13 +22,12 @@
         <img src="assets/images/BLU-SPEED-UNTIDAR.png" alt="Logo Universitas Tidar BLU Speed" width="94" height="44" style="height: 44px; width: auto; display: block;">
       </a>
 
-      <!-- Desktop & Mobile Navigation Menu (5 Menu Ringkas) -->
       <nav class="nav-menu" id="primary-nav" aria-label="Navigasi Utama">
         <div class="nav-item">
           <a href="index.html" class="nav-link">Beranda</a>
         </div>
         <div class="nav-item">
-          <a href="profile.html" class="nav-link">Tentang <span class="dropdown-icon" aria-hidden="true">&#9662;</span></a>
+          <a href="profile.html" class="nav-link active">Tentang <span class="dropdown-icon" aria-hidden="true">&#9662;</span></a>
           <div class="nav-dropdown">
             <a href="profile.html#sejarah" class="dropdown-link">Teknik Mekatronika</a>
             <a href="profile.html#profil-lulusan" class="dropdown-link">Profil Lulusan</a>
@@ -47,7 +47,7 @@
           </div>
         </div>
         <div class="nav-item">
-          <a href="https://ft.untidar.ac.id/teknik-elektro-sop-kpp/" target="_blank" rel="noopener noreferrer" class="nav-link active">Akademik</a>
+          <a href="https://ft.untidar.ac.id/teknik-elektro-sop-kpp/" target="_blank" rel="noopener noreferrer" class="nav-link">Akademik</a>
         </div>
         <div class="nav-item">
           <a href="download.html" class="nav-link">Pusat Unduhan</a>
@@ -60,254 +60,357 @@
     </div>
   </header>
 
-  <main>
+  <main id="main-content">
     <section class="page-header">
       <div class="container">
         <div class="breadcrumb">
           <a href="index.html">Beranda</a>
           <span>/</span>
-          <span>Sebaran Mata Kuliah</span>
+          <span>Mata Kuliah</span>
         </div>
-        <h1>Sebaran Mata Kuliah Per Semester</h1>
-        <p>Rincian kode mata kuliah, nama mata kuliah, bobot Satuan Kredit Semester (SKS), dan klasifikasi mata kuliah Program Studi S1 Teknik Mekatronika.</p>
+        <h1>Mata Kuliah Program Studi Teknik Mekatronika</h1>
+        <p>Struktur sebaran mata kuliah wajib per semester dan mata kuliah pilihan berdasarkan konsentrasi keahlian.</p>
       </div>
     </section>
 
     <section class="section-padding">
-      <div class="container">
-        
-        <!-- Filter Tabs -->
-        <div class="tab-filter" role="tablist">
-          <button class="tab-btn active" data-semester="all">Semua Semester</button>
-          <button class="tab-btn" data-semester="1">Semester 1</button>
-          <button class="tab-btn" data-semester="2">Semester 2</button>
-          <button class="tab-btn" data-semester="3">Semester 3</button>
-          <button class="tab-btn" data-semester="4">Semester 4</button>
-          <button class="tab-btn" data-semester="5">Semester 5</button>
-          <button class="tab-btn" data-semester="6">Semester 6</button>
-          <button class="tab-btn" data-semester="7">Semester 7</button>
-          <button class="tab-btn" data-semester="8">Semester 8</button>
+      <div class="container" style="display: flex; flex-direction: column; gap: 3rem;">
+
+        <!-- Semester 1 -->
+        <div>
+          <h2 class="section-title" style="font-size: 1.35rem; margin-bottom: 1rem;">Semester 1</h2>
+          <div class="card card-static" style="overflow-x: auto;">
+            <table class="academic-table">
+              <thead>
+                <tr>
+                  <th rowspan="2" style="width: 50px; text-align: center;">No</th>
+                  <th rowspan="2" style="width: 110px;">Kode</th>
+                  <th rowspan="2">Nama Mata Kuliah / <em>Name</em></th>
+                  <th colspan="2" style="text-align: center;">SKS</th>
+                  <th rowspan="2" style="width: 110px; text-align: center;">Jumlah SKS</th>
+                </tr>
+                <tr>
+                  <th style="width: 60px; text-align: center;">T</th>
+                  <th style="width: 60px; text-align: center;">P</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td style="text-align:center;">1</td><td>TMD200</td><td>Kalkulus Dasar<br><em style="color:var(--text-muted);font-size:0.85em;">Basic of Calculus</em></td><td style="text-align:center;">3</td><td style="text-align:center;">-</td><td style="text-align:center;font-weight:600;">3</td></tr>
+                <tr><td style="text-align:center;">2</td><td>TMD201</td><td>Fisika Dasar<br><em style="color:var(--text-muted);font-size:0.85em;">Basic of Physics</em></td><td style="text-align:center;">3</td><td style="text-align:center;">-</td><td style="text-align:center;font-weight:600;">3</td></tr>
+                <tr><td style="text-align:center;">3</td><td>TMD202</td><td>Kimia<br><em style="color:var(--text-muted);font-size:0.85em;">Chemistry</em></td><td style="text-align:center;">2</td><td style="text-align:center;">-</td><td style="text-align:center;font-weight:600;">2</td></tr>
+                <tr><td style="text-align:center;">4</td><td>TMD203</td><td>Biologi<br><em style="color:var(--text-muted);font-size:0.85em;">Biology</em></td><td style="text-align:center;">2</td><td style="text-align:center;">-</td><td style="text-align:center;font-weight:600;">2</td></tr>
+                <tr><td style="text-align:center;">5</td><td>TMC200</td><td>Teknik Digital<br><em style="color:var(--text-muted);font-size:0.85em;">Digital Engineering</em></td><td style="text-align:center;">2</td><td style="text-align:center;">-</td><td style="text-align:center;font-weight:600;">2</td></tr>
+                <tr><td style="text-align:center;">6</td><td>TMC201</td><td>Algoritma dan Pemrograman<br><em style="color:var(--text-muted);font-size:0.85em;">Algorithms and Programming</em></td><td style="text-align:center;">2</td><td style="text-align:center;">-</td><td style="text-align:center;font-weight:600;">2</td></tr>
+                <tr><td style="text-align:center;">7</td><td>TMC202</td><td>Keselamatan dan Kesehatan Kerja (K3)<br><em style="color:var(--text-muted);font-size:0.85em;">Occupational Safety and Health</em></td><td style="text-align:center;">2</td><td style="text-align:center;">-</td><td style="text-align:center;font-weight:600;">2</td></tr>
+                <tr><td style="text-align:center;">8</td><td>TMC203</td><td>Pengantar Mekatronika<br><em style="color:var(--text-muted);font-size:0.85em;">Introduction to Mechatronics</em></td><td style="text-align:center;">2</td><td style="text-align:center;">-</td><td style="text-align:center;font-weight:600;">2</td></tr>
+                <tr><td style="text-align:center;">9</td><td>MKU200</td><td>Pendidikan Agama<br><em style="color:var(--text-muted);font-size:0.85em;">Religious Education</em></td><td style="text-align:center;">2</td><td style="text-align:center;">-</td><td style="text-align:center;font-weight:600;">2</td></tr>
+                <tr style="background: var(--bg-surface-alt); font-weight: 700;"><td colspan="3">Jumlah</td><td style="text-align:center;">20</td><td style="text-align:center;">0</td><td style="text-align:center;">20</td></tr>
+              </tbody>
+            </table>
+          </div>
         </div>
 
-        <div id="course-container">
-          <!-- Semester 1 -->
-          <div class="semester-block" data-sem-id="1" style="margin-bottom: 2.5rem;">
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
-              <h3 style="color: var(--primary-navy); font-size: 1.35rem; font-weight: 700;">Semester I</h3>
-              <span class="top-badge">Total: 18 SKS</span>
-            </div>
-            <div class="table-responsive">
-              <table class="academic-table">
-                <thead>
-                  <tr>
-                    <th style="width: 15%;">Kode MK</th>
-                    <th style="width: 50%;">Nama Mata Kuliah</th>
-                    <th style="width: 15%;">Bobot SKS</th>
-                    <th style="width: 20%;">Kategori</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr><td><code>MKT101</code></td><td>Kalkulus I</td><td>3 SKS</td><td><span class="table-badge badge-wajib">Wajib Prodi</span></td></tr>
-                  <tr><td><code>MKT102</code></td><td>Fisika Dasar &amp; Praktikum</td><td>4 SKS</td><td><span class="table-badge badge-wajib">Wajib Prodi</span></td></tr>
-                  <tr><td><code>MKT103</code></td><td>Pengantar Teknik Mekatronika</td><td>2 SKS</td><td><span class="table-badge badge-wajib">Wajib Prodi</span></td></tr>
-                  <tr><td><code>MKT104</code></td><td>Algoritma &amp; Pemrograman Komputer</td><td>3 SKS</td><td><span class="table-badge badge-wajib">Wajib Prodi</span></td></tr>
-                  <tr><td><code>MKT105</code></td><td>Gambar Teknik &amp; CAD Dasar</td><td>2 SKS</td><td><span class="table-badge badge-wajib">Wajib Prodi</span></td></tr>
-                  <tr><td><code>UNI101</code></td><td>Pendidikan Pancasila</td><td>2 SKS</td><td><span class="table-badge badge-wajib">Wajib Universitas</span></td></tr>
-                  <tr><td><code>UNI102</code></td><td>Bahasa Indonesia Akademik</td><td>2 SKS</td><td><span class="table-badge badge-wajib">Wajib Universitas</span></td></tr>
-                </tbody>
-              </table>
-            </div>
+        <!-- Semester 2 -->
+        <div>
+          <h2 class="section-title" style="font-size: 1.35rem; margin-bottom: 1rem;">Semester 2</h2>
+          <div class="card card-static" style="overflow-x: auto;">
+            <table class="academic-table">
+              <thead>
+                <tr>
+                  <th rowspan="2" style="width: 50px; text-align: center;">No</th>
+                  <th rowspan="2" style="width: 110px;">Kode</th>
+                  <th rowspan="2">Nama Mata Kuliah / <em>Name</em></th>
+                  <th colspan="2" style="text-align: center;">SKS</th>
+                  <th rowspan="2" style="width: 110px; text-align: center;">Jumlah SKS</th>
+                </tr>
+                <tr>
+                  <th style="width: 60px; text-align: center;">T</th>
+                  <th style="width: 60px; text-align: center;">P</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td style="text-align:center;">1</td><td>TMD251</td><td>Kalkulus Lanjut<br><em style="color:var(--text-muted);font-size:0.85em;">Advanced of Calculus</em></td><td style="text-align:center;">3</td><td style="text-align:center;">-</td><td style="text-align:center;font-weight:600;">3</td></tr>
+                <tr><td style="text-align:center;">2</td><td>TMD252</td><td>Fisika Lanjut<br><em style="color:var(--text-muted);font-size:0.85em;">Advanced of Physics</em></td><td style="text-align:center;">3</td><td style="text-align:center;">-</td><td style="text-align:center;font-weight:600;">3</td></tr>
+                <tr><td style="text-align:center;">3</td><td>TMD253</td><td>Probabilitas dan Statistika<br><em style="color:var(--text-muted);font-size:0.85em;">Probability and Statistics</em></td><td style="text-align:center;">3</td><td style="text-align:center;">-</td><td style="text-align:center;font-weight:600;">3</td></tr>
+                <tr><td style="text-align:center;">4</td><td>TMC251</td><td>Material Teknik<br><em style="color:var(--text-muted);font-size:0.85em;">Material Science</em></td><td style="text-align:center;">3</td><td style="text-align:center;">-</td><td style="text-align:center;font-weight:600;">3</td></tr>
+                <tr><td style="text-align:center;">5</td><td>TMC252</td><td>Rangkaian Elektronika<br><em style="color:var(--text-muted);font-size:0.85em;">Electronic Circuits</em></td><td style="text-align:center;">3</td><td style="text-align:center;">-</td><td style="text-align:center;font-weight:600;">3</td></tr>
+                <tr><td style="text-align:center;">6</td><td>TMC253</td><td>Gambar Teknik<br><em style="color:var(--text-muted);font-size:0.85em;">Engineering Drawing</em></td><td style="text-align:center;">3</td><td style="text-align:center;">-</td><td style="text-align:center;font-weight:600;">3</td></tr>
+                <tr><td style="text-align:center;">7</td><td>TMC254</td><td>Praktikum Pemrograman<br><em style="color:var(--text-muted);font-size:0.85em;">Programming Laboratory</em></td><td style="text-align:center;">-</td><td style="text-align:center;">1</td><td style="text-align:center;font-weight:600;">1</td></tr>
+                <tr><td style="text-align:center;">8</td><td>TMC255</td><td>Praktikum Teknik Digital<br><em style="color:var(--text-muted);font-size:0.85em;">Digital Engineering Laboratory</em></td><td style="text-align:center;">-</td><td style="text-align:center;">1</td><td style="text-align:center;font-weight:600;">1</td></tr>
+                <tr style="background: var(--bg-surface-alt); font-weight: 700;"><td colspan="3">Jumlah</td><td style="text-align:center;">18</td><td style="text-align:center;">2</td><td style="text-align:center;">20</td></tr>
+              </tbody>
+            </table>
           </div>
+        </div>
 
-          <!-- Semester 2 -->
-          <div class="semester-block" data-sem-id="2" style="margin-bottom: 2.5rem;">
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
-              <h3 style="color: var(--primary-navy); font-size: 1.35rem; font-weight: 700;">Semester II</h3>
-              <span class="top-badge">Total: 19 SKS</span>
-            </div>
-            <div class="table-responsive">
-              <table class="academic-table">
-                <thead>
-                  <tr>
-                    <th style="width: 15%;">Kode MK</th>
-                    <th style="width: 50%;">Nama Mata Kuliah</th>
-                    <th style="width: 15%;">Bobot SKS</th>
-                    <th style="width: 20%;">Kategori</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr><td><code>MKT201</code></td><td>Kalkulus II &amp; Persamaan Diferensial</td><td>3 SKS</td><td><span class="table-badge badge-wajib">Wajib Prodi</span></td></tr>
-                  <tr><td><code>MKT202</code></td><td>Rangkaian Listrik &amp; Praktikum</td><td>4 SKS</td><td><span class="table-badge badge-wajib">Wajib Prodi</span></td></tr>
-                  <tr><td><code>MKT203</code></td><td>Mekanika Teknik &amp; Statika Struktur</td><td>3 SKS</td><td><span class="table-badge badge-wajib">Wajib Prodi</span></td></tr>
-                  <tr><td><code>MKT204</code></td><td>Elektronika Dasar</td><td>3 SKS</td><td><span class="table-badge badge-wajib">Wajib Prodi</span></td></tr>
-                  <tr><td><code>MKT205</code></td><td>Material Teknik Mekatronika</td><td>2 SKS</td><td><span class="table-badge badge-wajib">Wajib Prodi</span></td></tr>
-                  <tr><td><code>UNI201</code></td><td>Pendidikan Agama</td><td>2 SKS</td><td><span class="table-badge badge-wajib">Wajib Universitas</span></td></tr>
-                  <tr><td><code>UNI202</code></td><td>Bahasa Inggris Teknik</td><td>2 SKS</td><td><span class="table-badge badge-wajib">Wajib Universitas</span></td></tr>
-                </tbody>
-              </table>
-            </div>
+        <!-- Semester 3 -->
+        <div>
+          <h2 class="section-title" style="font-size: 1.35rem; margin-bottom: 1rem;">Semester 3</h2>
+          <div class="card card-static" style="overflow-x: auto;">
+            <table class="academic-table">
+              <thead>
+                <tr>
+                  <th rowspan="2" style="width: 50px; text-align: center;">No</th>
+                  <th rowspan="2" style="width: 110px;">Kode</th>
+                  <th rowspan="2">Nama Mata Kuliah / <em>Name</em></th>
+                  <th colspan="2" style="text-align: center;">SKS</th>
+                  <th rowspan="2" style="width: 110px; text-align: center;">Jumlah SKS</th>
+                </tr>
+                <tr>
+                  <th style="width: 60px; text-align: center;">T</th>
+                  <th style="width: 60px; text-align: center;">P</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td style="text-align:center;">1</td><td>TMD300</td><td>Matematika Dasar<br><em style="color:var(--text-muted);font-size:0.85em;">Basic of Mathematics</em></td><td style="text-align:center;">3</td><td style="text-align:center;">-</td><td style="text-align:center;font-weight:600;">3</td></tr>
+                <tr><td style="text-align:center;">2</td><td>TMD301</td><td>Aljabar Linier<br><em style="color:var(--text-muted);font-size:0.85em;">Linear Algebra</em></td><td style="text-align:center;">3</td><td style="text-align:center;">-</td><td style="text-align:center;font-weight:600;">3</td></tr>
+                <tr><td style="text-align:center;">3</td><td>TMD302</td><td>Praktikum Fisika<br><em style="color:var(--text-muted);font-size:0.85em;">Physics Laboratory</em></td><td style="text-align:center;">-</td><td style="text-align:center;">1</td><td style="text-align:center;font-weight:600;">1</td></tr>
+                <tr><td style="text-align:center;">4</td><td>TMC300</td><td>Metode Numerik<br><em style="color:var(--text-muted);font-size:0.85em;">Numerical Method</em></td><td style="text-align:center;">2</td><td style="text-align:center;">-</td><td style="text-align:center;font-weight:600;">2</td></tr>
+                <tr><td style="text-align:center;">5</td><td>TMC301</td><td>Pengolahan Isyarat<br><em style="color:var(--text-muted);font-size:0.85em;">Signal Processing</em></td><td style="text-align:center;">3</td><td style="text-align:center;">-</td><td style="text-align:center;font-weight:600;">3</td></tr>
+                <tr><td style="text-align:center;">6</td><td>TMC302</td><td>Instrumentasi dan Pengukuran<br><em style="color:var(--text-muted);font-size:0.85em;">Instrumentation and Measurement</em></td><td style="text-align:center;">2</td><td style="text-align:center;">-</td><td style="text-align:center;font-weight:600;">2</td></tr>
+                <tr><td style="text-align:center;">7</td><td>TMC303</td><td>Pneumatik dan Hidrolik<br><em style="color:var(--text-muted);font-size:0.85em;">Pneumatic and Hydraulic</em></td><td style="text-align:center;">3</td><td style="text-align:center;">-</td><td style="text-align:center;font-weight:600;">3</td></tr>
+                <tr><td style="text-align:center;">8</td><td>TMC304</td><td>Mekanika Kekuatan Bahan<br><em style="color:var(--text-muted);font-size:0.85em;">Strength Mechanics of Materials</em></td><td style="text-align:center;">2</td><td style="text-align:center;">-</td><td style="text-align:center;font-weight:600;">2</td></tr>
+                <tr><td style="text-align:center;">9</td><td>TMC305</td><td>Praktikum Rangkaian Elektronika<br><em style="color:var(--text-muted);font-size:0.85em;">Electronics Circuit Laboratory</em></td><td style="text-align:center;">-</td><td style="text-align:center;">1</td><td style="text-align:center;font-weight:600;">1</td></tr>
+                <tr style="background: var(--bg-surface-alt); font-weight: 700;"><td colspan="3">Jumlah</td><td style="text-align:center;">18</td><td style="text-align:center;">2</td><td style="text-align:center;">20</td></tr>
+              </tbody>
+            </table>
           </div>
+        </div>
 
-          <!-- Semester 3 -->
-          <div class="semester-block" data-sem-id="3" style="margin-bottom: 2.5rem;">
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
-              <h3 style="color: var(--primary-navy); font-size: 1.35rem; font-weight: 700;">Semester III</h3>
-              <span class="top-badge">Total: 19 SKS</span>
-            </div>
-            <div class="table-responsive">
-              <table class="academic-table">
-                <thead>
-                  <tr>
-                    <th style="width: 15%;">Kode MK</th>
-                    <th style="width: 50%;">Nama Mata Kuliah</th>
-                    <th style="width: 15%;">Bobot SKS</th>
-                    <th style="width: 20%;">Kategori</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr><td><code>MKT301</code></td><td>Elektronika Daya &amp; Penggerak Motor</td><td>3 SKS</td><td><span class="table-badge badge-wajib">Wajib Prodi</span></td></tr>
-                  <tr><td><code>MKT302</code></td><td>Sistem Sensor, Transduser &amp; Pengukuran</td><td>3 SKS</td><td><span class="table-badge badge-wajib">Wajib Prodi</span></td></tr>
-                  <tr><td><code>MKT303</code></td><td>Sistem Mikroprosesor &amp; Mikrokontroler</td><td>4 SKS</td><td><span class="table-badge badge-wajib">Wajib Prodi</span></td></tr>
-                  <tr><td><code>MKT304</code></td><td>Kinematika &amp; Dinamika Mekanisme</td><td>3 SKS</td><td><span class="table-badge badge-wajib">Wajib Prodi</span></td></tr>
-                  <tr><td><code>MKT305</code></td><td>Sinyal &amp; Sistem Kontrol Analog</td><td>3 SKS</td><td><span class="table-badge badge-wajib">Wajib Prodi</span></td></tr>
-                  <tr><td><code>MKT306</code></td><td>Elemen Mesin Mekatronika</td><td>3 SKS</td><td><span class="table-badge badge-wajib">Wajib Prodi</span></td></tr>
-                </tbody>
-              </table>
-            </div>
+        <!-- Semester 4 -->
+        <div>
+          <h2 class="section-title" style="font-size: 1.35rem; margin-bottom: 1rem;">Semester 4</h2>
+          <div class="card card-static" style="overflow-x: auto;">
+            <table class="academic-table">
+              <thead>
+                <tr>
+                  <th rowspan="2" style="width: 50px; text-align: center;">No</th>
+                  <th rowspan="2" style="width: 110px;">Kode</th>
+                  <th rowspan="2">Nama Mata Kuliah / <em>Name</em></th>
+                  <th colspan="2" style="text-align: center;">SKS</th>
+                  <th rowspan="2" style="width: 110px; text-align: center;">Jumlah SKS</th>
+                </tr>
+                <tr>
+                  <th style="width: 60px; text-align: center;">T</th>
+                  <th style="width: 60px; text-align: center;">P</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td style="text-align:center;">1</td><td>TMD351</td><td>Matematika Lanjut<br><em style="color:var(--text-muted);font-size:0.85em;">Advanced of Mathematics</em></td><td style="text-align:center;">3</td><td style="text-align:center;">-</td><td style="text-align:center;font-weight:600;">3</td></tr>
+                <tr><td style="text-align:center;">2</td><td>TMC351</td><td>Teknik Kendali<br><em style="color:var(--text-muted);font-size:0.85em;">Control Engineering</em></td><td style="text-align:center;">3</td><td style="text-align:center;">-</td><td style="text-align:center;font-weight:600;">3</td></tr>
+                <tr><td style="text-align:center;">3</td><td>TMC352</td><td>Komunikasi Data<br><em style="color:var(--text-muted);font-size:0.85em;">Data Communication</em></td><td style="text-align:center;">2</td><td style="text-align:center;">-</td><td style="text-align:center;font-weight:600;">2</td></tr>
+                <tr><td style="text-align:center;">4</td><td>TMC353</td><td>Teknik Neuro Fuzzy<br><em style="color:var(--text-muted);font-size:0.85em;">Neuro Fuzzy Technique</em></td><td style="text-align:center;">2</td><td style="text-align:center;">-</td><td style="text-align:center;font-weight:600;">2</td></tr>
+                <tr><td style="text-align:center;">5</td><td>TMC354</td><td>Getaran Mekanis<br><em style="color:var(--text-muted);font-size:0.85em;">Mechanical Vibrations</em></td><td style="text-align:center;">2</td><td style="text-align:center;">-</td><td style="text-align:center;font-weight:600;">2</td></tr>
+                <tr><td style="text-align:center;">6</td><td>TMC355</td><td>Praktikum Pengukuran<br><em style="color:var(--text-muted);font-size:0.85em;">Measurement Laboratory</em></td><td style="text-align:center;">-</td><td style="text-align:center;">1</td><td style="text-align:center;font-weight:600;">1</td></tr>
+                <tr><td style="text-align:center;">7</td><td>TMC356</td><td>Mikrokontroler<br><em style="color:var(--text-muted);font-size:0.85em;">Microcontroller</em></td><td style="text-align:center;">2</td><td style="text-align:center;">-</td><td style="text-align:center;font-weight:600;">2</td></tr>
+                <tr><td style="text-align:center;">8</td><td>TMC357</td><td>Programmable Logic Controller (PLC)<br><em style="color:var(--text-muted);font-size:0.85em;">Programmable Logic Controller (PLC)</em></td><td style="text-align:center;">2</td><td style="text-align:center;">-</td><td style="text-align:center;font-weight:600;">2</td></tr>
+                <tr><td style="text-align:center;">9</td><td>TMU351</td><td>Dasar-Dasar Kewirausahaan<br><em style="color:var(--text-muted);font-size:0.85em;">Basic of Business</em></td><td style="text-align:center;">2</td><td style="text-align:center;">-</td><td style="text-align:center;font-weight:600;">2</td></tr>
+                <tr style="background: var(--bg-surface-alt); font-weight: 700;"><td colspan="3">Jumlah</td><td style="text-align:center;">18</td><td style="text-align:center;">1</td><td style="text-align:center;">19</td></tr>
+              </tbody>
+            </table>
           </div>
+        </div>
 
-          <!-- Semester 4 -->
-          <div class="semester-block" data-sem-id="4" style="margin-bottom: 2.5rem;">
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
-              <h3 style="color: var(--primary-navy); font-size: 1.35rem; font-weight: 700;">Semester IV</h3>
-              <span class="top-badge">Total: 18 SKS</span>
-            </div>
-            <div class="table-responsive">
-              <table class="academic-table">
-                <thead>
-                  <tr>
-                    <th style="width: 15%;">Kode MK</th>
-                    <th style="width: 50%;">Nama Mata Kuliah</th>
-                    <th style="width: 15%;">Bobot SKS</th>
-                    <th style="width: 20%;">Kategori</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr><td><code>MKT401</code></td><td>Sistem Kendali Digital &amp; PLC</td><td>4 SKS</td><td><span class="table-badge badge-wajib">Wajib Prodi</span></td></tr>
-                  <tr><td><code>MKT402</code></td><td>Pneumatika &amp; Hidrolika Industri</td><td>3 SKS</td><td><span class="table-badge badge-wajib">Wajib Prodi</span></td></tr>
-                  <tr><td><code>MKT403</code></td><td>Sistem Tertanam (Embedded Systems)</td><td>3 SKS</td><td><span class="table-badge badge-wajib">Wajib Prodi</span></td></tr>
-                  <tr><td><code>MKT404</code></td><td>Pemrosesan Citra &amp; Visi Komputer</td><td>3 SKS</td><td><span class="table-badge badge-wajib">Wajib Prodi</span></td></tr>
-                  <tr><td><code>MKT405</code></td><td>Metode Numerik &amp; Komputasi Teknik</td><td>3 SKS</td><td><span class="table-badge badge-wajib">Wajib Prodi</span></td></tr>
-                  <tr><td><code>UNI401</code></td><td>Kewarganegaraan</td><td>2 SKS</td><td><span class="table-badge badge-wajib">Wajib Universitas</span></td></tr>
-                </tbody>
-              </table>
-            </div>
+        <!-- Semester 5 -->
+        <div>
+          <h2 class="section-title" style="font-size: 1.35rem; margin-bottom: 1rem;">Semester 5</h2>
+          <div class="card card-static" style="overflow-x: auto;">
+            <table class="academic-table">
+              <thead>
+                <tr>
+                  <th rowspan="2" style="width: 50px; text-align: center;">No</th>
+                  <th rowspan="2" style="width: 110px;">Kode</th>
+                  <th rowspan="2">Nama Mata Kuliah / <em>Name</em></th>
+                  <th colspan="2" style="text-align: center;">SKS</th>
+                  <th rowspan="2" style="width: 110px; text-align: center;">Jumlah SKS</th>
+                </tr>
+                <tr>
+                  <th style="width: 60px; text-align: center;">T</th>
+                  <th style="width: 60px; text-align: center;">P</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td style="text-align:center;">1</td><td>TMC400</td><td>Dinamika<br><em style="color:var(--text-muted);font-size:0.85em;">Dynamics</em></td><td style="text-align:center;">3</td><td style="text-align:center;">-</td><td style="text-align:center;font-weight:600;">3</td></tr>
+                <tr><td style="text-align:center;">2</td><td>TMC401</td><td>Sensor dan Aktuator<br><em style="color:var(--text-muted);font-size:0.85em;">Sensors and Actuators</em></td><td style="text-align:center;">3</td><td style="text-align:center;">-</td><td style="text-align:center;font-weight:600;">3</td></tr>
+                <tr><td style="text-align:center;">3</td><td>TMC402</td><td>Praktikum Teknik Kendali<br><em style="color:var(--text-muted);font-size:0.85em;">Control Engineering Laboratory</em></td><td style="text-align:center;">-</td><td style="text-align:center;">1</td><td style="text-align:center;font-weight:600;">1</td></tr>
+                <tr><td style="text-align:center;">4</td><td>TMC403</td><td>Robotika<br><em style="color:var(--text-muted);font-size:0.85em;">Robotics</em></td><td style="text-align:center;">3</td><td style="text-align:center;">-</td><td style="text-align:center;font-weight:600;">3</td></tr>
+                <tr><td style="text-align:center;">5</td><td>TMC404</td><td>Computer Numerical Control (CNC)<br><em style="color:var(--text-muted);font-size:0.85em;">Computer Numerical Control (CNC)</em></td><td style="text-align:center;">2</td><td style="text-align:center;">-</td><td style="text-align:center;font-weight:600;">2</td></tr>
+                <tr><td style="text-align:center;">6</td><td>TMC405</td><td>Praktikum Mikrokontroler<br><em style="color:var(--text-muted);font-size:0.85em;">Microcontroller Laboratory</em></td><td style="text-align:center;">-</td><td style="text-align:center;">1</td><td style="text-align:center;font-weight:600;">1</td></tr>
+                <tr><td style="text-align:center;">7</td><td>TMC406</td><td>Praktikum PLC<br><em style="color:var(--text-muted);font-size:0.85em;">PLC Laboratory</em></td><td style="text-align:center;">-</td><td style="text-align:center;">1</td><td style="text-align:center;font-weight:600;">1</td></tr>
+                <tr><td style="text-align:center;">8</td><td>MKU400</td><td>Pancasila<br><em style="color:var(--text-muted);font-size:0.85em;">Pancasila</em></td><td style="text-align:center;">2</td><td style="text-align:center;">-</td><td style="text-align:center;font-weight:600;">2</td></tr>
+                <tr><td style="text-align:center;">9</td><td>TMU400</td><td>Praktik Kewirausahaan<br><em style="color:var(--text-muted);font-size:0.85em;">Entrepreneurial Practice</em></td><td style="text-align:center;">-</td><td style="text-align:center;">2</td><td style="text-align:center;font-weight:600;">2</td></tr>
+                <tr style="background: var(--bg-surface-alt); font-weight: 700;"><td colspan="3">Jumlah</td><td style="text-align:center;">13</td><td style="text-align:center;">5</td><td style="text-align:center;">18</td></tr>
+              </tbody>
+            </table>
           </div>
+        </div>
 
-          <!-- Semester 5 -->
-          <div class="semester-block" data-sem-id="5" style="margin-bottom: 2.5rem;">
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
-              <h3 style="color: var(--primary-navy); font-size: 1.35rem; font-weight: 700;">Semester V</h3>
-              <span class="top-badge">Total: 19 SKS</span>
-            </div>
-            <div class="table-responsive">
-              <table class="academic-table">
-                <thead>
-                  <tr>
-                    <th style="width: 15%;">Kode MK</th>
-                    <th style="width: 50%;">Nama Mata Kuliah</th>
-                    <th style="width: 15%;">Bobot SKS</th>
-                    <th style="width: 20%;">Kategori</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr><td><code>MKT501</code></td><td>Pengantar Robotika &amp; Kinematika Robot</td><td>4 SKS</td><td><span class="table-badge badge-wajib">Wajib Prodi</span></td></tr>
-                  <tr><td><code>MKT502</code></td><td>Otomasi Industri &amp; SCADA</td><td>3 SKS</td><td><span class="table-badge badge-wajib">Wajib Prodi</span></td></tr>
-                  <tr><td><code>MKT503</code></td><td>Kecerdasan Buatan dalam Mekatronika</td><td>3 SKS</td><td><span class="table-badge badge-wajib">Wajib Prodi</span></td></tr>
-                  <tr><td><code>MKT504</code></td><td>Desain Terintegrasi Mekatronika I (Capstone)</td><td>3 SKS</td><td><span class="table-badge badge-wajib">Wajib Prodi</span></td></tr>
-                  <tr><td><code>MKT505</code></td><td>Internet of Things (IoT) untuk Industri</td><td>3 SKS</td><td><span class="table-badge badge-wajib">Wajib Prodi</span></td></tr>
-                  <tr><td><code>MKTP51</code></td><td>Robotika Mobile &amp; Navigasi Otonom</td><td>3 SKS</td><td><span class="table-badge badge-pilihan">Pilihan Konsentrasi</span></td></tr>
-                </tbody>
-              </table>
-            </div>
+        <!-- Semester 6 -->
+        <div>
+          <h2 class="section-title" style="font-size: 1.35rem; margin-bottom: 1rem;">Semester 6</h2>
+          <div class="card card-static" style="overflow-x: auto;">
+            <table class="academic-table">
+              <thead>
+                <tr>
+                  <th rowspan="2" style="width: 50px; text-align: center;">No</th>
+                  <th rowspan="2" style="width: 110px;">Kode</th>
+                  <th rowspan="2">Nama Mata Kuliah / <em>Name</em></th>
+                  <th colspan="2" style="text-align: center;">SKS</th>
+                  <th rowspan="2" style="width: 110px; text-align: center;">Jumlah SKS</th>
+                </tr>
+                <tr>
+                  <th style="width: 60px; text-align: center;">T</th>
+                  <th style="width: 60px; text-align: center;">P</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td style="text-align:center;">1</td><td>TMC451</td><td>Sistem Manufaktur Fleksibel<br><em style="color:var(--text-muted);font-size:0.85em;">Flexible Manufacturing System</em></td><td style="text-align:center;">2</td><td style="text-align:center;">-</td><td style="text-align:center;font-weight:600;">2</td></tr>
+                <tr><td style="text-align:center;">2</td><td>TMC452</td><td>Praktikum Mekatronika<br><em style="color:var(--text-muted);font-size:0.85em;">Mechatronics Laboratory</em></td><td style="text-align:center;">-</td><td style="text-align:center;">1</td><td style="text-align:center;font-weight:600;">1</td></tr>
+                <tr><td style="text-align:center;">3</td><td>TMC453</td><td>Praktikum CNC<br><em style="color:var(--text-muted);font-size:0.85em;">CNC Laboratory</em></td><td style="text-align:center;">-</td><td style="text-align:center;">1</td><td style="text-align:center;font-weight:600;">1</td></tr>
+                <tr><td style="text-align:center;">4</td><td>MKU451</td><td>Pendidikan Kewarganegaraan<br><em style="color:var(--text-muted);font-size:0.85em;">Citizenship</em></td><td style="text-align:center;">2</td><td style="text-align:center;">-</td><td style="text-align:center;font-weight:600;">2</td></tr>
+                <tr><td style="text-align:center;">5</td><td>MKU452</td><td>Bahasa Indonesia<br><em style="color:var(--text-muted);font-size:0.85em;">Indonesian</em></td><td style="text-align:center;">2</td><td style="text-align:center;">-</td><td style="text-align:center;font-weight:600;">2</td></tr>
+                <tr><td style="text-align:center;">6</td><td>TMU451</td><td>Bahasa Inggris<br><em style="color:var(--text-muted);font-size:0.85em;">English</em></td><td style="text-align:center;">2</td><td style="text-align:center;">-</td><td style="text-align:center;font-weight:600;">2</td></tr>
+                <tr><td style="text-align:center;">7</td><td>TMP45X</td><td>Mata Kuliah Pilihan 1</td><td style="text-align:center;">3</td><td style="text-align:center;">-</td><td style="text-align:center;font-weight:600;">3</td></tr>
+                <tr><td style="text-align:center;">8</td><td>TMP45X</td><td>Mata Kuliah Pilihan 2</td><td style="text-align:center;">3</td><td style="text-align:center;">-</td><td style="text-align:center;font-weight:600;">3</td></tr>
+                <tr><td style="text-align:center;">9</td><td>TMP45X</td><td>Mata Kuliah Pilihan 3</td><td style="text-align:center;">3</td><td style="text-align:center;">-</td><td style="text-align:center;font-weight:600;">3</td></tr>
+                <tr style="background: var(--bg-surface-alt); font-weight: 700;"><td colspan="3">Jumlah</td><td style="text-align:center;">17</td><td style="text-align:center;">2</td><td style="text-align:center;">19</td></tr>
+              </tbody>
+            </table>
           </div>
+        </div>
 
-          <!-- Semester 6 -->
-          <div class="semester-block" data-sem-id="6" style="margin-bottom: 2.5rem;">
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
-              <h3 style="color: var(--primary-navy); font-size: 1.35rem; font-weight: 700;">Semester VI</h3>
-              <span class="top-badge">Total: 16 SKS</span>
-            </div>
-            <div class="table-responsive">
-              <table class="academic-table">
-                <thead>
-                  <tr>
-                    <th style="width: 15%;">Kode MK</th>
-                    <th style="width: 50%;">Nama Mata Kuliah</th>
-                    <th style="width: 15%;">Bobot SKS</th>
-                    <th style="width: 20%;">Kategori</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr><td><code>MKT601</code></td><td>Robotika Manipulator Industri</td><td>3 SKS</td><td><span class="table-badge badge-wajib">Wajib Prodi</span></td></tr>
-                  <tr><td><code>MKT602</code></td><td>Desain Terintegrasi Mekatronika II</td><td>3 SKS</td><td><span class="table-badge badge-wajib">Wajib Prodi</span></td></tr>
-                  <tr><td><code>MKT603</code></td><td>Metodologi Penelitian &amp; Penulisan Ilmiah</td><td>2 SKS</td><td><span class="table-badge badge-wajib">Wajib Prodi</span></td></tr>
-                  <tr><td><code>MKT604</code></td><td>Technopreneurship &amp; Etika Profesi Rekayasa</td><td>2 SKS</td><td><span class="table-badge badge-wajib">Wajib Prodi</span></td></tr>
-                  <tr><td><code>MKTP61</code></td><td>Sistem Kendali Cerdas &amp; Logika Fuzzy</td><td>3 SKS</td><td><span class="table-badge badge-pilihan">Pilihan Konsentrasi</span></td></tr>
-                  <tr><td><code>MKTP62</code></td><td>Manufaktur Presisi &amp; CNC Otomasi</td><td>3 SKS</td><td><span class="table-badge badge-pilihan">Pilihan Konsentrasi</span></td></tr>
-                </tbody>
-              </table>
-            </div>
+        <!-- Semester 7 -->
+        <div>
+          <h2 class="section-title" style="font-size: 1.35rem; margin-bottom: 1rem;">Semester 7</h2>
+          <div class="card card-static" style="overflow-x: auto;">
+            <table class="academic-table">
+              <thead>
+                <tr>
+                  <th rowspan="2" style="width: 50px; text-align: center;">No</th>
+                  <th rowspan="2" style="width: 110px;">Kode</th>
+                  <th rowspan="2">Nama Mata Kuliah / <em>Name</em></th>
+                  <th colspan="2" style="text-align: center;">SKS</th>
+                  <th rowspan="2" style="width: 110px; text-align: center;">Jumlah SKS</th>
+                </tr>
+                <tr>
+                  <th style="width: 60px; text-align: center;">T</th>
+                  <th style="width: 60px; text-align: center;">P</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td style="text-align:center;">1</td><td>TMU500</td><td>Praktik Kerja Lapangan (PKL)<br><em style="color:var(--text-muted);font-size:0.85em;">Practical Work</em></td><td style="text-align:center;">-</td><td style="text-align:center;">2</td><td style="text-align:center;font-weight:600;">2</td></tr>
+                <tr><td style="text-align:center;">2</td><td>TMC500</td><td>Metodologi Penelitian<br><em style="color:var(--text-muted);font-size:0.85em;">Research Methodology</em></td><td style="text-align:center;">2</td><td style="text-align:center;">-</td><td style="text-align:center;font-weight:600;">2</td></tr>
+                <tr><td style="text-align:center;">3</td><td>TMC501</td><td>Manajemen Proyek<br><em style="color:var(--text-muted);font-size:0.85em;">Project Management</em></td><td style="text-align:center;">2</td><td style="text-align:center;">-</td><td style="text-align:center;font-weight:600;">2</td></tr>
+                <tr><td style="text-align:center;">4</td><td>TMC502</td><td>Perencanaan Sistem Mekatronika<br><em style="color:var(--text-muted);font-size:0.85em;">Mechatronic System Design</em></td><td style="text-align:center;">4</td><td style="text-align:center;">-</td><td style="text-align:center;font-weight:600;">4</td></tr>
+                <tr><td style="text-align:center;">5</td><td>TMP50X</td><td>Mata Kuliah Pilihan 4</td><td style="text-align:center;">3</td><td style="text-align:center;">-</td><td style="text-align:center;font-weight:600;">3</td></tr>
+                <tr><td style="text-align:center;">6</td><td>TMP50X</td><td>Mata Kuliah Pilihan 5</td><td style="text-align:center;">3</td><td style="text-align:center;">-</td><td style="text-align:center;font-weight:600;">3</td></tr>
+                <tr><td style="text-align:center;">7</td><td>TMP50X</td><td>Mata Kuliah Pilihan 6</td><td style="text-align:center;">3</td><td style="text-align:center;">-</td><td style="text-align:center;font-weight:600;">3</td></tr>
+                <tr style="background: var(--bg-surface-alt); font-weight: 700;"><td colspan="3">Jumlah</td><td style="text-align:center;">17</td><td style="text-align:center;">2</td><td style="text-align:center;">19</td></tr>
+              </tbody>
+            </table>
           </div>
+        </div>
 
-          <!-- Semester 7 -->
-          <div class="semester-block" data-sem-id="7" style="margin-bottom: 2.5rem;">
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
-              <h3 style="color: var(--primary-navy); font-size: 1.35rem; font-weight: 700;">Semester VII</h3>
-              <span class="top-badge">Total: 15 SKS</span>
-            </div>
-            <div class="table-responsive">
-              <table class="academic-table">
-                <thead>
-                  <tr>
-                    <th style="width: 15%;">Kode MK</th>
-                    <th style="width: 50%;">Nama Mata Kuliah</th>
-                    <th style="width: 15%;">Bobot SKS</th>
-                    <th style="width: 20%;">Kategori</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr><td><code>MKT701</code></td><td>Praktik Kerja Lapangan (PKL) / Magang Industri</td><td>4 SKS</td><td><span class="table-badge badge-wajib">Wajib Prodi</span></td></tr>
-                  <tr><td><code>MKT702</code></td><td>Seminar Proposal Skripsi</td><td>2 SKS</td><td><span class="table-badge badge-wajib">Wajib Prodi</span></td></tr>
-                  <tr><td><code>MKT703</code></td><td>Kuliah Kerja Nyata (KKN)</td><td>3 SKS</td><td><span class="table-badge badge-wajib">Wajib Universitas</span></td></tr>
-                  <tr><td><code>MKTP71</code></td><td>Digital Twin &amp; Cyber-Physical Systems</td><td>3 SKS</td><td><span class="table-badge badge-pilihan">Pilihan Konsentrasi</span></td></tr>
-                  <tr><td><code>MKTP72</code></td><td>Kendaraan Listrik &amp; Sistem Otonomus</td><td>3 SKS</td><td><span class="table-badge badge-pilihan">Pilihan Konsentrasi</span></td></tr>
-                </tbody>
-              </table>
-            </div>
+        <!-- Semester 8 -->
+        <div>
+          <h2 class="section-title" style="font-size: 1.35rem; margin-bottom: 1rem;">Semester 8</h2>
+          <div class="card card-static" style="overflow-x: auto;">
+            <table class="academic-table">
+              <thead>
+                <tr>
+                  <th rowspan="2" style="width: 50px; text-align: center;">No</th>
+                  <th rowspan="2" style="width: 110px;">Kode</th>
+                  <th rowspan="2">Nama Mata Kuliah / <em>Name</em></th>
+                  <th colspan="2" style="text-align: center;">SKS</th>
+                  <th rowspan="2" style="width: 110px; text-align: center;">Jumlah SKS</th>
+                </tr>
+                <tr>
+                  <th style="width: 60px; text-align: center;">T</th>
+                  <th style="width: 60px; text-align: center;">P</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td style="text-align:center;">1</td><td>TMU551</td><td>Kuliah Kerja Nyata (KKN)<br><em style="color:var(--text-muted);font-size:0.85em;">Community Service Program</em></td><td style="text-align:center;">-</td><td style="text-align:center;">3</td><td style="text-align:center;font-weight:600;">3</td></tr>
+                <tr><td style="text-align:center;">2</td><td>TMU552</td><td>Seminar<br><em style="color:var(--text-muted);font-size:0.85em;">Colloquium</em></td><td style="text-align:center;">2</td><td style="text-align:center;">-</td><td style="text-align:center;font-weight:600;">2</td></tr>
+                <tr><td style="text-align:center;">3</td><td>TMU553</td><td>Skripsi<br><em style="color:var(--text-muted);font-size:0.85em;">Undergraduate Thesis</em></td><td style="text-align:center;">4</td><td style="text-align:center;">-</td><td style="text-align:center;font-weight:600;">4</td></tr>
+                <tr style="background: var(--bg-surface-alt); font-weight: 700;"><td colspan="3">Jumlah</td><td style="text-align:center;">6</td><td style="text-align:center;">3</td><td style="text-align:center;">9</td></tr>
+              </tbody>
+            </table>
           </div>
+        </div>
 
-          <!-- Semester 8 -->
-          <div class="semester-block" data-sem-id="8" style="margin-bottom: 2.5rem;">
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
-              <h3 style="color: var(--primary-navy); font-size: 1.35rem; font-weight: 700;">Semester VIII</h3>
-              <span class="top-badge">Total: 6 SKS</span>
-            </div>
-            <div class="table-responsive">
-              <table class="academic-table">
-                <thead>
-                  <tr>
-                    <th style="width: 15%;">Kode MK</th>
-                    <th style="width: 50%;">Nama Mata Kuliah</th>
-                    <th style="width: 15%;">Bobot SKS</th>
-                    <th style="width: 20%;">Kategori</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr><td><code>MKT801</code></td><td>Tugas Akhir / Skripsi Sarjana Rekayasa Mekatronika</td><td>6 SKS</td><td><span class="table-badge badge-wajib">Wajib Prodi</span></td></tr>
-                </tbody>
-              </table>
-            </div>
+        <!-- Mata Kuliah Pilihan: Konsentrasi Robotic Process Automation (RPA) -->
+        <div>
+          <h2 class="section-title" style="font-size: 1.35rem; margin-bottom: 1rem;">Mata Kuliah Pilihan &mdash; Konsentrasi Robotic Process Automation (RPA)</h2>
+          <div class="card card-static" style="overflow-x: auto;">
+            <table class="academic-table">
+              <thead>
+                <tr>
+                  <th style="width: 50px; text-align: center;">No</th>
+                  <th style="width: 110px;">Kode</th>
+                  <th>Nama Mata Kuliah / <em>Name</em></th>
+                  <th style="width: 110px; text-align: center;">Jumlah SKS</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td style="text-align:center;">1</td><td>TMP500</td><td>Pengolahan Citra Digital<br><em style="color:var(--text-muted);font-size:0.85em;">Digital Image Processing</em></td><td style="text-align:center;font-weight:600;">3</td></tr>
+                <tr><td style="text-align:center;">2</td><td>TMP501</td><td>Sistem Terbenam<br><em style="color:var(--text-muted);font-size:0.85em;">Embedded System</em></td><td style="text-align:center;font-weight:600;">3</td></tr>
+                <tr><td style="text-align:center;">3</td><td>TMP502</td><td>Kendali Cerdas<br><em style="color:var(--text-muted);font-size:0.85em;">Smart Control</em></td><td style="text-align:center;font-weight:600;">3</td></tr>
+                <tr><td style="text-align:center;">4</td><td>TMP503</td><td>Komputer Visi<br><em style="color:var(--text-muted);font-size:0.85em;">Computer Vision</em></td><td style="text-align:center;font-weight:600;">3</td></tr>
+                <tr><td style="text-align:center;">5</td><td>TMP504</td><td>Pervasive Computing<br><em style="color:var(--text-muted);font-size:0.85em;">Pervasive Computing</em></td><td style="text-align:center;font-weight:600;">3</td></tr>
+                <tr><td style="text-align:center;">6</td><td>TMP505</td><td>Kecerdasan Buatan<br><em style="color:var(--text-muted);font-size:0.85em;">Artificial Intelligence</em></td><td style="text-align:center;font-weight:600;">3</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Mata Kuliah Pilihan: Konsentrasi Otomasi Industri -->
+        <div>
+          <h2 class="section-title" style="font-size: 1.35rem; margin-bottom: 1rem;">Mata Kuliah Pilihan &mdash; Konsentrasi Otomasi Industri</h2>
+          <div class="card card-static" style="overflow-x: auto;">
+            <table class="academic-table">
+              <thead>
+                <tr>
+                  <th style="width: 50px; text-align: center;">No</th>
+                  <th style="width: 110px;">Kode</th>
+                  <th>Nama Mata Kuliah / <em>Name</em></th>
+                  <th style="width: 110px; text-align: center;">Jumlah SKS</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td style="text-align:center;">1</td><td>TMP506</td><td>Teknik Akuisisi Data<br><em style="color:var(--text-muted);font-size:0.85em;">Data Acquisition Techniques</em></td><td style="text-align:center;font-weight:600;">3</td></tr>
+                <tr><td style="text-align:center;">2</td><td>TMP507</td><td>Internet of Things (IoT)<br><em style="color:var(--text-muted);font-size:0.85em;">Internet of Things (IoT)</em></td><td style="text-align:center;font-weight:600;">3</td></tr>
+                <tr><td style="text-align:center;">3</td><td>TMP508</td><td>Jaringan Komputer<br><em style="color:var(--text-muted);font-size:0.85em;">Computer Network</em></td><td style="text-align:center;font-weight:600;">3</td></tr>
+                <tr><td style="text-align:center;">4</td><td>TMP509</td><td>Perancangan Sistem Digital<br><em style="color:var(--text-muted);font-size:0.85em;">Digital System Design</em></td><td style="text-align:center;font-weight:600;">3</td></tr>
+                <tr><td style="text-align:center;">5</td><td>TMP510</td><td>Perancangan Mesin Elektro Mekanik<br><em style="color:var(--text-muted);font-size:0.85em;">Design of Electro Mechanical Machines</em></td><td style="text-align:center;font-weight:600;">3</td></tr>
+                <tr><td style="text-align:center;">6</td><td>TMP511</td><td>Supervisory Control And Data Acquisition (SCADA)<br><em style="color:var(--text-muted);font-size:0.85em;">Supervisory Control And Data Acquisition (SCADA)</em></td><td style="text-align:center;font-weight:600;">3</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Mata Kuliah Pilihan: Konsentrasi Mekanika -->
+        <div>
+          <h2 class="section-title" style="font-size: 1.35rem; margin-bottom: 1rem;">Mata Kuliah Pilihan &mdash; Konsentrasi Mekanika</h2>
+          <div class="card card-static" style="overflow-x: auto;">
+            <table class="academic-table">
+              <thead>
+                <tr>
+                  <th style="width: 50px; text-align: center;">No</th>
+                  <th style="width: 110px;">Kode</th>
+                  <th>Nama Mata Kuliah / <em>Name</em></th>
+                  <th style="width: 110px; text-align: center;">Jumlah SKS</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td style="text-align:center;">1</td><td>TMP512</td><td>Micro Electro Mechanical Systems (MEMs)<br><em style="color:var(--text-muted);font-size:0.85em;">Micro Electro Mechanical Systems (MEMs)</em></td><td style="text-align:center;font-weight:600;">3</td></tr>
+                <tr><td style="text-align:center;">2</td><td>TMP513</td><td>Computer Aided Engineering (CAE)<br><em style="color:var(--text-muted);font-size:0.85em;">Computer Aided Engineering (CAE)</em></td><td style="text-align:center;font-weight:600;">3</td></tr>
+                <tr><td style="text-align:center;">3</td><td>TMP514</td><td>Metalurgi Fisik dan Mekanik<br><em style="color:var(--text-muted);font-size:0.85em;">Physical and Mechanical Metallurgy</em></td><td style="text-align:center;font-weight:600;">3</td></tr>
+                <tr><td style="text-align:center;">4</td><td>TMP515</td><td>Dinamika Mesin<br><em style="color:var(--text-muted);font-size:0.85em;">Mechanical Dynamics</em></td><td style="text-align:center;font-weight:600;">3</td></tr>
+                <tr><td style="text-align:center;">5</td><td>TMP516</td><td>Additive Manufacturing<br><em style="color:var(--text-muted);font-size:0.85em;">Additive Manufacturing</em></td><td style="text-align:center;font-weight:600;">3</td></tr>
+                <tr><td style="text-align:center;">6</td><td>TMP517</td><td>Biomekanika<br><em style="color:var(--text-muted);font-size:0.85em;">Biomechanics</em></td><td style="text-align:center;font-weight:600;">3</td></tr>
+              </tbody>
+            </table>
           </div>
         </div>
 
@@ -315,42 +418,75 @@
     </section>
   </main>
 
-  <!-- Footer -->
+  <!-- Main Footer -->
   <footer class="site-footer">
     <div class="container footer-top">
       <div class="footer-grid">
         <div class="footer-col-brand">
-          <img src="assets/images/logo-untidar-mekatronika.svg" alt="Logo Footer" style="filter: brightness(0) invert(1);">
-          <p style="font-size: 0.875rem;">Program Studi S1 Teknik Mekatronika, Fakultas Teknik, Universitas Tidar.</p>
+          <div style="margin-bottom: 0.75rem;">
+            <div style="font-weight: 800; font-size: 1.05rem; color: #ffffff; letter-spacing: 0.02em;">TEKNIK MEKATRONIKA</div>
+            <div style="font-size: 0.78rem; color: #f5c01a; font-weight: 600; letter-spacing: 0.04em;">FAKULTAS TEKNIK &bull; UNIVERSITAS TIDAR</div>
+          </div>
+          <p style="font-size: 0.875rem; line-height: 1.7; margin-bottom: 1.25rem;">
+            Program Studi S1 Teknik Mekatronika, Fakultas Teknik, Universitas Tidar. Mempersiapkan generasi unggul dalam
+            rekayasa sistem mekatronika dan otomasi masa depan.
+          </p>
+          <div class="social-links">
+            <a href="https://www.instagram.com/teknikmekatronika.untidar/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Instagram Resmi Teknik Mekatronika UNTIDAR">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5a4.25 4.25 0 0 0 4.25 4.25h8.5a4.25 4.25 0 0 0 4.25-4.25v-8.5a4.25 4.25 0 0 0-4.25-4.25h-8.5zm8.75 2.25a1 1 0 1 1 0 2 1 1 0 0 1 0-2zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z"/></svg>
+            </a>
+          </div>
         </div>
+
         <div class="footer-col">
-          <h4 class="footer-title">Tautan</h4>
+          <h4 class="footer-title">Navigasi Utama</h4>
           <ul class="footer-links">
             <li><a href="index.html">Beranda</a></li>
-            <li><a href="profile.html">Profil</a></li>
-            <li><a href="curriculum.html">Kurikulum</a></li>
+            <li><a href="profile.html">Tentang</a></li>
+            <li><a href="organization.html">Struktur Organisasi</a></li>
+            <li><a href="https://ft.untidar.ac.id/teknik-elektro-sop-kpp/" target="_blank" rel="noopener noreferrer">Akademik</a></li>
+            <li><a href="download.html">Pusat Unduhan</a></li>
           </ul>
         </div>
+
         <div class="footer-col">
-          <h4 class="footer-title">Dokumen</h4>
+          <h4 class="footer-title">Informasi &amp; Layanan</h4>
           <ul class="footer-links">
-            <li><a href="download.html">Buku Pedoman</a></li>
+            <li><a href="organization.html#pengelola">Pengelola Program Studi</a></li>
+            <li><a href="organization.html#dosen">Data Dosen</a></li>
+            <li><a href="organization.html#tendik">Tenaga Kependidikan</a></li>
+            <li><a href="profile.html#akreditasi">Akreditasi &amp; Fasilitas</a></li>
             <li><a href="contact.html">Kontak</a></li>
           </ul>
         </div>
+
         <div class="footer-col">
-          <h4 class="footer-title">Admin</h4>
-          <a href="admin.html" class="btn btn-sm btn-gold">&#9881; Panel CMS</a>
+          <h4 class="footer-title">Kontak Resmi</h4>
+          <p style="font-size: 0.85rem; margin-bottom: 0.5rem; color: #cbd5e1;">
+            <strong>Gedung Fakultas Teknik UNTIDAR</strong><br>
+            Jl. Kapten Suparman No. 39, Magelang, Jawa Tengah 56116
+          </p>
+          <p style="font-size: 0.85rem; margin-bottom: 0.5rem; color: #cbd5e1;">
+            Email: teknik@untidar.ac.id / teknikmekatronika@untidar.ac.id
+          </p>
+          <p style="font-size: 0.82rem; margin-top: 0.75rem; color: #cbd5e1; line-height: 1.6;">
+            <strong>Tautan Resmi FT:</strong><br>
+            <a href="https://ft.untidar.ac.id/" target="_blank" rel="noopener noreferrer" style="color: #93c5fd;">Situs Resmi Teknik UNTIDAR</a><br>
+            <a href="https://untidar.ac.id/" target="_blank" rel="noopener noreferrer" style="color: #93c5fd;">Situs Resmi UNTIDAR</a><br>
+            <a href="https://www.instagram.com/ftuntidar" target="_blank" rel="noopener noreferrer" style="color: #93c5fd;">Instagram FT UNTIDAR</a>
+          </p>
         </div>
       </div>
     </div>
     <div class="footer-bottom">
-      <div class="container">
-        <p>&copy; 2026 Program Studi S1 Teknik Mekatronika - Universitas Tidar.</p>
+      <div class="container"
+        style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem;">
+        <p>&copy; 2026 Program Studi S1 Teknik Mekatronika - Universitas Tidar. Hak Cipta Dilindungi.</p>
       </div>
     </div>
   </footer>
 
   <script src="assets/js/main.js"></script>
 </body>
+
 </html>
