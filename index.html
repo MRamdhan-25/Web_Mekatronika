@@ -19,11 +19,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="index.html" class="brand-link" aria-label="Beranda S1 Teknik Mekatronika UNTIDAR">
-        <div class="brand-badge-box">TM</div>
-        <div class="brand-text-col">
-          <span class="brand-subtext">FAKULTAS TEKNIK &bull; UNTIDAR</span>
-          <span class="brand-title">S1 Teknik Mekatronika</span>
-        </div>
+        <img src="assets/images/BLU-SPEED-UNTIDAR.png" alt="Logo Universitas Tidar BLU Speed" width="94" height="44" style="height: 44px; width: auto; display: block;">
       </a>
 
       <!-- Desktop & Mobile Navigation Menu (5 Menu Ringkas) -->
@@ -39,7 +35,6 @@
             <a href="profile.html#visi-misi" class="dropdown-link">Visi, Misi, Tujuan &amp; Sasaran</a>
             <a href="profile.html#akreditasi" class="dropdown-link">Akreditasi</a>
             <a href="courses.html" class="dropdown-link">Mata Kuliah</a>
-            <a href="curriculum.html" class="dropdown-link">Kurikulum dan Panduan Akademik</a>
             <a href="profile.html#fasilitas" class="dropdown-link">Fasilitas</a>
             <a href="contact.html" class="dropdown-link">Kontak</a>
           </div>
@@ -53,24 +48,10 @@
           </div>
         </div>
         <div class="nav-item">
-          <a href="curriculum.html" class="nav-link">Akademik <span class="dropdown-icon" aria-hidden="true">&#9662;</span></a>
-          <div class="nav-dropdown">
-            <a href="curriculum.html#kpp" class="dropdown-link">Prosedur Kuliah Praktik Pengganti (KPP)</a>
-            <a href="curriculum.html#kklp" class="dropdown-link">Prosedur Kuliah Kerja Lapangan Pengganti (KKLP)</a>
-            <a href="curriculum.html#perkuliahan" class="dropdown-link">Prosedur Pelaksanaan Perkuliahan</a>
-            <a href="curriculum.html#tugas-akhir" class="dropdown-link">Prosedur Tugas Akhir S1</a>
-            <a href="curriculum.html#uts-uas" class="dropdown-link">Prosedur UTS &amp; UAS</a>
-            <a href="curriculum.html#susulan-uts-uas" class="dropdown-link">Prosedur Susulan UTS &amp; UAS</a>
-            <a href="curriculum.html#praktikum" class="dropdown-link">Prosedur Praktikum</a>
-          </div>
+          <a href="https://ft.untidar.ac.id/teknik-elektro-sop-kpp/" target="_blank" rel="noopener noreferrer" class="nav-link">Akademik</a>
         </div>
         <div class="nav-item">
-          <a href="download.html" class="nav-link">Pusat Unduhan <span class="dropdown-icon" aria-hidden="true">&#9662;</span></a>
-          <div class="nav-dropdown">
-            <a href="download.html#fkpp" class="dropdown-link">Unduh Formulir KP Pengganti (FKPP)</a>
-            <a href="download.html#fkklp" class="dropdown-link">Unduhan Formulir KKL Pengganti (FKKLP)</a>
-            <a href="download.html#tugas-akhir" class="dropdown-link">Unduh Formulir Tugas Akhir Daring</a>
-          </div>
+          <a href="download.html" class="nav-link">Pusat Unduhan</a>
         </div>
       </nav>
 
@@ -82,8 +63,13 @@
 
   <main id="main-content">
     <!-- 1. Hero Banner Section -->
-    <section id="sec-hero" style="width: 100%; overflow: hidden; background: #e8f4f8;">
-      <img src="assets/images/hero-banner.png" alt="Program Studi S1 Teknik Mekatronika Universitas Tidar" width="1920" height="825" fetchpriority="high" style="width: 100%; height: auto; display: block; object-fit: cover;">
+    <section id="sec-hero" style="position: relative; width: 100%; height: clamp(340px, 48vw, 500px); overflow: hidden; background: #023880;">
+      <img src="assets/images/hero-gedung-ft.jpg" alt="Gedung Fakultas Teknik Universitas Tidar" width="1920" height="1080" fetchpriority="high" style="width: 100%; height: 100%; display: block; object-fit: cover; object-position: center;">
+      <div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(2, 56, 128, 0.55) 0%, rgba(26, 75, 140, 0.72) 70%, rgba(255, 255, 255, 0.96) 100%);"></div>
+      <div class="container" style="position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding-bottom: 2.5rem; z-index: 2;">
+        <h1 style="font-family: 'Inter', 'Plus Jakarta Sans', sans-serif; font-size: clamp(2.1rem, 4.5vw, 3.5rem); font-weight: 800; color: #ffffff; letter-spacing: -0.02em; text-shadow: 0 2px 12px rgba(0, 0, 0, 0.35); margin: 0;">Teknik Mekatronika</h1>
+        <p style="font-family: 'Inter', 'Plus Jakarta Sans', sans-serif; font-size: clamp(1.1rem, 2.2vw, 1.55rem); font-weight: 600; color: #f5c01a; letter-spacing: 0.04em; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.35); margin: 0.5rem 0 0;">Universitas Tidar</p>
+      </div>
     </section>
 
     <!-- 2. Deskripsi Singkat -->
@@ -194,12 +180,10 @@
           <article class="card">
             <div class="card-img-wrap">
               <img src="Bahan berita/Dosen Meka memonev mahasiswa Magang di PT. Metapoly.jpeg" alt="Dosen Mekatronika memonev mahasiswa Magang di PT. Metapoly" loading="lazy">
-              <span class="card-badge">Berita</span>
             </div>
             <div class="card-body">
               <h3 class="card-title">Dosen Mekatronika Memonev Mahasiswa Magang di PT. Metapoly</h3>
               <p class="card-text">Kegiatan monitoring dan evaluasi mahasiswa magang Program Studi Teknik Mekatronika di PT. Metapoly.</p>
-              <a href="activities.html" class="btn btn-outline btn-sm">Baca Selengkapnya</a>
             </div>
           </article>
 
@@ -207,12 +191,10 @@
           <article class="card">
             <div class="card-img-wrap">
               <img src="Bahan berita/Dosen Mekatronika mengikuti kegiatan tahunan asosiasi Fortei di Unhas Makassar.jpeg" alt="Dosen Mekatronika mengikuti kegiatan tahunan asosiasi Fortei di Unhas Makassar" loading="lazy">
-              <span class="card-badge">Berita</span>
             </div>
             <div class="card-body">
               <h3 class="card-title">Dosen Mekatronika Mengikuti Kegiatan Tahunan Asosiasi FORTEI di Unhas Makassar</h3>
               <p class="card-text">Partisipasi dosen Teknik Mekatronika dalam kegiatan tahunan asosiasi FORTEI di Universitas Hasanuddin, Makassar.</p>
-              <a href="activities.html" class="btn btn-outline btn-sm">Baca Selengkapnya</a>
             </div>
           </article>
 
@@ -220,29 +202,26 @@
           <article class="card">
             <div class="card-img-wrap">
               <img src="Bahan berita/Pengabdian dosen Mekatronika, robotik di SMP 7 Magelang Mendorong SDGs 4.jpeg" alt="Pengabdian dosen Mekatronika, robotik di SMP 7 Magelang Mendorong SDGs 4" loading="lazy">
-              <span class="card-badge">Berita</span>
             </div>
             <div class="card-body">
               <h3 class="card-title">Pengabdian Dosen Mekatronika: Robotik di SMP 7 Magelang Mendorong SDGs 4</h3>
               <p class="card-text">Kegiatan pengabdian kepada masyarakat oleh dosen Teknik Mekatronika bidang robotik di SMP 7 Magelang dalam mendukung SDGs 4.</p>
-              <a href="activities.html" class="btn btn-outline btn-sm">Baca Selengkapnya</a>
             </div>
           </article>
         </div>
 
         <!-- Pengumuman -->
         <div class="card" style="margin-top: 2rem; padding: 1.75rem; border-left: 4px solid var(--accent-yellow);">
-          <span class="top-badge" style="display: inline-block; margin-bottom: 0.75rem;">Pengumuman</span>
           <h3 class="card-title" style="margin-bottom: 0.75rem;">Informasi Format Proposal Kerja Praktik (KP)</h3>
           <p class="card-text" style="margin-bottom: 1rem;">
             Mahasiswa yang akan melaksanakan Kerja Praktik dapat mengakses contoh format proposal KP melalui FT Untidar &gt; Akses Layanan FT &gt; Jurusan Teknik Elektro, Mekatronika dan Informasi &gt; Berkas Pengajuan KP.
           </p>
-          <a href="https://drive.google.com/file/d/1V2yZDK33sQ-UzJ8mWujZ9icAlSWCzIgt/view" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Akses Langsung Berkas Proposal KP</a>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.75rem;">
+            <a href="https://drive.google.com/file/d/1V2yZDK33sQ-UzJ8mWujZ9icAlSWCzIgt/view" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Akses Langsung Berkas Proposal KP</a>
+            <a href="assets/docs/BUKU PANDUAN KP FIX.pdf" download class="btn btn-navy btn-sm">Unduh Buku Panduan KP (PDF)</a>
+          </div>
         </div>
 
-        <div style="text-align: center; margin-top: 2.5rem;">
-          <a href="activities.html" class="btn btn-primary">Selengkapnya</a>
-        </div>
       </div>
     </section>
 
@@ -254,35 +233,19 @@
         </div>
 
         <div class="cards-grid-4" style="margin-top: 1.5rem;">
-          <a href="download.html#tugas-akhir" class="card" style="padding: 1.25rem; text-align: center; font-weight: 600; color: var(--primary-navy);">Form Pengajuan TA</a>
-          <a href="download.html#fkpp" class="card" style="padding: 1.25rem; text-align: center; font-weight: 600; color: var(--primary-navy);">Form KP Pengganti</a>
-          <a href="download.html" class="card" style="padding: 1.25rem; text-align: center; font-weight: 600; color: var(--primary-navy);">Formulir Permohonan Residen Lab</a>
-          <a href="partners.html" class="card" style="padding: 1.25rem; text-align: center; font-weight: 600; color: var(--primary-navy);">Karir JTE</a>
-          <a href="https://docs.google.com/forms/d/e/1FAIpQLSf_-ZdCIt_-glAfHQfPlcfZQAVTkf3NsnI14JI1u-WrkK3Nog/viewform" target="_blank" rel="noopener noreferrer" class="card" style="padding: 1.25rem; text-align: center; font-weight: 600; color: var(--primary-navy);">Tracer Study</a>
-          <a href="https://docs.google.com/forms/d/e/1FAIpQLScV-JpqMSX8GpAggI7gL4pF9AI-Yb9InnECMdkap3juH5igrQ/viewform" target="_blank" rel="noopener noreferrer" class="card" style="padding: 1.25rem; text-align: center; font-weight: 600; color: var(--primary-navy);">Angket Kepuasan Alumni</a>
-          <a href="https://docs.google.com/forms/d/e/1FAIpQLSeNXeCvyYWj9EaCDBdimpRb6T6hUjL0tgoeuyOPFxIfTyk-Fg/viewform" target="_blank" rel="noopener noreferrer" class="card" style="padding: 1.25rem; text-align: center; font-weight: 600; color: var(--primary-navy);">Angket Monev Perkuliahan</a>
+          <a href="https://silabtidar.id/" target="_blank" rel="noopener noreferrer" class="card" style="padding: 1.25rem; text-align: center; font-weight: 600; color: var(--primary-navy);">Peminjaman Alat Lab</a>
+          <a href="https://lpmpp.untidar.ac.id/" target="_blank" rel="noopener noreferrer" class="card" style="padding: 1.25rem; text-align: center; font-weight: 600; color: var(--primary-navy);">MONEV</a>
+          <a href="https://karier.untidar.ac.id/" target="_blank" rel="noopener noreferrer" class="card" style="padding: 1.25rem; text-align: center; font-weight: 600; color: var(--primary-navy);">Info Karir</a>
+          <a href="https://siluni.untidar.ac.id/" target="_blank" rel="noopener noreferrer" class="card" style="padding: 1.25rem; text-align: center; font-weight: 600; color: var(--primary-navy);">Tracer Study</a>
         </div>
       </div>
     </section>
 
-    <!-- 7. Sosial Media & Video Profil -->
+    <!-- 7. Video Profil -->
     <section class="section-padding section-bg-alt" id="sec-sosmed-video">
-      <div class="container" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2.5rem; align-items: start;">
-        <div>
-          <h2 class="section-title">Sosial Media</h2>
-          <p style="color: var(--text-muted); margin-top: 0.5rem;">Kanal resmi media sosial Fakultas Teknik &amp; Teknik Mekatronika UNTIDAR.</p>
-          <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.25rem;">
-            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="btn btn-navy btn-sm">Instagram</a>
-          </div>
-        </div>
-
-        <div>
-          <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 8px; box-shadow: var(--shadow-md);">
-            <iframe title="Video Profil Fakultas Teknik Universitas Tidar 2024" src="https://www.youtube.com/embed/5-KEC8NMsfw" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-          </div>
-          <div style="text-align: center; margin-top: 1rem;">
-            <a href="https://www.youtube.com/@fakultasteknikuntidar8841" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Lihat Semua Video</a>
-          </div>
+      <div class="container" style="max-width: 760px; margin: 0 auto;">
+        <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 8px; box-shadow: var(--shadow-md);">
+          <iframe title="Video Profil Fakultas Teknik Universitas Tidar 2024" src="https://www.youtube.com/embed/5-KEC8NMsfw" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
       </div>
     </section>
@@ -294,15 +257,18 @@
     <div class="container footer-top">
       <div class="footer-grid">
         <div class="footer-col-brand">
-          <img src="assets/images/logo-untidar-mekatronika.svg" alt="Logo Footer Mekatronika UNTIDAR"
-            style="filter: brightness(0) invert(1);">
+          <div style="margin-bottom: 0.75rem;">
+            <div style="font-weight: 800; font-size: 1.05rem; color: #ffffff; letter-spacing: 0.02em;">TEKNIK MEKATRONIKA</div>
+            <div style="font-size: 0.78rem; color: #f5c01a; font-weight: 600; letter-spacing: 0.04em;">FAKULTAS TEKNIK &bull; UNIVERSITAS TIDAR</div>
+          </div>
           <p style="font-size: 0.875rem; line-height: 1.7; margin-bottom: 1.25rem;">
             Program Studi S1 Teknik Mekatronika, Fakultas Teknik, Universitas Tidar. Mempersiapkan generasi unggul dalam
             rekayasa sistem mekatronika dan otomasi masa depan.
           </p>
           <div class="social-links">
-            <a href="https://instagram.com" target="_blank" rel="noopener" class="social-btn"
-              aria-label="Instagram Resmi">&#128247;</a>
+            <a href="https://www.instagram.com/teknikmekatronika.untidar/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Instagram Resmi Teknik Mekatronika UNTIDAR">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5a4.25 4.25 0 0 0 4.25 4.25h8.5a4.25 4.25 0 0 0 4.25-4.25v-8.5a4.25 4.25 0 0 0-4.25-4.25h-8.5zm8.75 2.25a1 1 0 1 1 0 2 1 1 0 0 1 0-2zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z"/></svg>
+            </a>
           </div>
         </div>
 
@@ -310,21 +276,21 @@
           <h4 class="footer-title">Navigasi Utama</h4>
           <ul class="footer-links">
             <li><a href="index.html">Beranda</a></li>
-            <li><a href="profile.html">Profil Program Studi</a></li>
-            <li><a href="curriculum.html">Struktur Kurikulum</a></li>
-            <li><a href="courses.html">Sebaran Mata Kuliah</a></li>
-            <li><a href="download.html">Unduhan Akademik</a></li>
+            <li><a href="profile.html">Tentang</a></li>
+            <li><a href="organization.html">Struktur Organisasi</a></li>
+            <li><a href="https://ft.untidar.ac.id/teknik-elektro-sop-kpp/" target="_blank" rel="noopener noreferrer">Akademik</a></li>
+            <li><a href="download.html">Pusat Unduhan</a></li>
           </ul>
         </div>
 
         <div class="footer-col">
-          <h4 class="footer-title">Aktivitas &amp; Mitra</h4>
+          <h4 class="footer-title">Informasi &amp; Layanan</h4>
           <ul class="footer-links">
-            <li><a href="activities.html#dosen">Kegiatan Dosen</a></li>
-            <li><a href="activities.html#mahasiswa">Kegiatan Mahasiswa</a></li>
-            <li><a href="activities.html#prodi">Kegiatan Program Studi</a></li>
-            <li><a href="achievements.html">Galeri Prestasi</a></li>
-            <li><a href="partners.html">Jejaring Kerjasama</a></li>
+            <li><a href="organization.html#pengelola">Pengelola Program Studi</a></li>
+            <li><a href="organization.html#dosen">Data Dosen</a></li>
+            <li><a href="organization.html#tendik">Tenaga Kependidikan</a></li>
+            <li><a href="profile.html#akreditasi">Akreditasi &amp; Fasilitas</a></li>
+            <li><a href="contact.html">Kontak</a></li>
           </ul>
         </div>
 
@@ -335,8 +301,13 @@
             Jl. Kapten Suparman No. 39, Magelang, Jawa Tengah 56116
           </p>
           <p style="font-size: 0.85rem; margin-bottom: 0.5rem; color: #cbd5e1;">
-            Telepon: (0293) 364113<br>
-            Email: mekatronika@untidar.ac.id
+            Email: teknik@untidar.ac.id / teknikmekatronika@untidar.ac.id
+          </p>
+          <p style="font-size: 0.82rem; margin-top: 0.75rem; color: #cbd5e1; line-height: 1.6;">
+            <strong>Tautan Resmi FT:</strong><br>
+            <a href="https://ft.untidar.ac.id/" target="_blank" rel="noopener noreferrer" style="color: #93c5fd;">Situs Resmi Teknik UNTIDAR</a><br>
+            <a href="https://untidar.ac.id/" target="_blank" rel="noopener noreferrer" style="color: #93c5fd;">Situs Resmi UNTIDAR</a><br>
+            <a href="https://www.instagram.com/ftuntidar" target="_blank" rel="noopener noreferrer" style="color: #93c5fd;">Instagram FT UNTIDAR</a>
           </p>
           <div style="margin-top: 1rem;">
             <a href="admin.html" class="btn btn-sm btn-gold" style="width: 100%;">&#9881; Simulator Dashboard CMS</a>
@@ -348,7 +319,6 @@
       <div class="container"
         style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem;">
         <p>&copy; 2026 Program Studi S1 Teknik Mekatronika - Universitas Tidar. Hak Cipta Dilindungi.</p>
-        <p style="color: #64748b;">Prototype Referensi Desain Modern &amp; Modular CMS</p>
       </div>
     </div>
   </footer>
